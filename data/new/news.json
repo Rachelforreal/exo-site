@@ -1,5 +1,73 @@
 [
   {
+    "id": "bili-BV1bb1jz4EGA",
+    "date": "2026-11-29",
+    "title": "【鲤鱼炫】牛牛传媒长公主电饭煲和队友闪闪一起直播，鲤鱼炫给闪闪看蛋的吴世勋视频，闪闪…",
+    "summary": "B站 UP 主「瓦片君来了」上传成员直播录屏：【鲤鱼炫】牛牛传媒长公主电饭煲和队友闪闪一起直播，鲤鱼炫给闪闪看蛋的吴世勋视频，闪闪绷不住了！！！",
+    "members": [
+      "sehun"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 瓦片君来了",
+        "url": "https://www.bilibili.com/video/BV1bb1jz4EGA"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1CZ1LzmEhz",
+    "date": "2026-11-29",
+    "title": "鲤鱼炫【牛牛】给闪闪看苏弟和周也合照 鲤鱼炫:我们老板还认识吴世勋",
+    "summary": "B站 UP 主「无畏契约护苏宝」上传成员直播录屏：鲤鱼炫【牛牛】给闪闪看苏弟和周也合照 鲤鱼炫:我们老板还认识吴世勋",
+    "members": [
+      "sehun"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 无畏契约护苏宝",
+        "url": "https://www.bilibili.com/video/BV1CZ1LzmEhz"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1UC1VzJENs",
+    "date": "2026-11-29",
+    "title": "【261128】 【朴灿烈】KPOP PLANET IN TAIPEI 灿烈饭拍视频合集",
+    "summary": "B站 UP 主「EXO安利小社」上传成员直播录屏：【261128】 【朴灿烈】KPOP PLANET IN TAIPEI 灿烈饭拍视频合集",
+    "members": [
+      "chanyeol"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · EXO安利小社",
+        "url": "https://www.bilibili.com/video/BV1UC1VzJENs"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1kB15zkEEy",
+    "date": "2026-11-29",
+    "title": "EXO《咆哮》Show Champion 打歌舞台130821",
+    "summary": "B站 UP 主「EXO男饭swj」上传舞台视频：EXO《咆哮》Show Champion 打歌舞台130821",
+    "members": [
+      "group"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · EXO男饭swj",
+        "url": "https://www.bilibili.com/video/BV1kB15zkEEy"
+      }
+    ]
+  },
+  {
     "id": "yt-BLXy1-jimk4",
     "date": "2026-11-29",
     "title": "🏆🏆🩶 #KAI #SEHUN #EXO #weareoneEXO #Weib…",
@@ -14,6 +82,40 @@
       {
         "name": "EXO 官方油管",
         "url": "https://www.youtube.com/watch?v=BLXy1-jimk4"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1tR1MzqEV5",
+    "date": "2026-11-28",
+    "title": "261108 EXO六巡首尔安可场D3 《I&#x27;m home》都暻秀直拍",
+    "summary": "B站 UP 主「martini十四行诗」上传舞台视频：261108 EXO六巡首尔安可场D3 《I&#x27;m home》都暻秀直拍",
+    "members": [
+      "do"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · martini十四行诗",
+        "url": "https://www.bilibili.com/video/BV1tR1MzqEV5"
+      }
+    ]
+  },
+  {
+    "id": "yt-k27ik5vDhKA",
+    "date": "2026-11-28",
+    "title": "[SUB] EP.81-2. Baby DONT Cry | 베돈크와 나 베돈크와…",
+    "summary": "KBS Kpop 舞台更新视频：[SUB] EP.81-2. Baby DONT Cry | 베돈크와 나 베돈크와 나 돌박과 베돈크는 어떤 사이일까 [Baby DONT Cry 'Replay']🔄 2탄 [4K]",
+    "members": [
+      "lay"
+    ],
+    "verification": "media",
+    "channel": "YouTube",
+    "sources": [
+      {
+        "name": "KBS Kpop 舞台",
+        "url": "https://www.youtube.com/watch?v=k27ik5vDhKA"
       }
     ]
   },
