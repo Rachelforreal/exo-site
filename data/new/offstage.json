@@ -1,5 +1,35 @@
 [
   {
+    "id": "os-yt-BLXy1-jimk4",
+    "date": "2026-11-29",
+    "publishedAt": "2026-11-29T11:08:35+08:00",
+    "kind": "video",
+    "isCha": true,
+    "platform": "YouTube",
+    "badge": "YT Shorts",
+    "members": [
+      "kai",
+      "sehun"
+    ],
+    "author": "@weareoneEXO",
+    "collab": "",
+    "song": "",
+    "duration": "0:25",
+    "title": "🏆🏆🩶 #KAI #SEHUN #EXO #weareoneEXO #WeiboCultu",
+    "captionOrig": "🏆🏆🩶 #KAI #SEHUN #EXO #weareoneEXO #WeiboCulturalNight",
+    "captionZh": "EXO 官方油管 近 7 天更新：🏆🏆🩶 #KAI #SEHUN #EXO #weareoneEXO #WeiboCulturalNight",
+    "cover": "img/offstage/os-yt-BLXy1-jimk4-1.jpg",
+    "images": [
+      "img/offstage/os-yt-BLXy1-jimk4-1.jpg"
+    ],
+    "primaryUrl": "https://www.youtube.com/shorts/BLXy1-jimk4",
+    "primaryLabel": "前往 YouTube 原片 ↗",
+    "secondaryUrl": "",
+    "secondaryLabel": "",
+    "mirrorUrl": "https://search.bilibili.com/all?keyword=%F0%9F%8F%86%F0%9F%8F%86%F0%9F%A9%B6%20%23KAI%20%23SEHUN%20%23EXO%20%23wea",
+    "mirrorLabel": "国内 B站搜原片 ↗"
+  },
+  {
     "id": "os-yt-kkKP_KP_Ut8",
     "date": "2026-11-28",
     "publishedAt": "2026-11-28T17:30:03+08:00",
@@ -772,36 +802,6 @@
     "secondaryLabel": "",
     "mirrorUrl": "",
     "mirrorLabel": ""
-  },
-  {
-    "id": "os-do-jakarta-261122",
-    "date": "2026-11-22",
-    "kind": "photo",
-    "isCha": false,
-    "platform": "Instagram",
-    "badge": "IG 多图",
-    "members": [
-      "do"
-    ],
-    "author": "@d.o.hkyungsoo",
-    "collab": "",
-    "song": "",
-    "duration": "",
-    "title": "都暻秀《DAY OFF》雅加达站两日后台纪念照",
-    "captionOrig": "26.11.21–22 DOH KYUNG SOO CONCERT TOUR [DAY OFF] IN JAKARTA 📸",
-    "captionZh": "雅加达连开两场演出落幕后的后台定格：「即使时光流逝，无论何时都会在暻秀身边同频呼吸。」",
-    "primaryUrl": "https://m.weibo.cn/detail/5368151954687058",
-    "primaryLabel": "查看官方后台组图 ↗",
-    "secondaryUrl": "https://www.instagram.com/companysoosoo/",
-    "secondaryLabel": "IG ↗",
-    "mirrorUrl": "",
-    "mirrorLabel": "",
-    "cover": "img/offstage/os-do-jakarta-261122-1.webp",
-    "images": [
-      "img/offstage/os-do-jakarta-261122-1.webp",
-      "img/offstage/os-do-jakarta-261122-2.webp",
-      "img/offstage/os-do-jakarta-261122-3.webp"
-    ]
   },
   {
     "id": "os-wb-5367720097090948",
