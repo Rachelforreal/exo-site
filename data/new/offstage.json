@@ -746,35 +746,6 @@
     "mirrorLabel": ""
   },
   {
-    "id": "os-yt-BfIUI5QYNmU",
-    "date": "2026-11-22",
-    "publishedAt": "2026-11-22T17:30:30+08:00",
-    "kind": "video",
-    "isCha": true,
-    "platform": "YouTube",
-    "badge": "YT Shorts",
-    "members": [
-      "chanyeol"
-    ],
-    "author": "@CHANYEOL",
-    "collab": "",
-    "song": "",
-    "duration": "0:25",
-    "title": "카이형 미안",
-    "captionOrig": "카이형 미안",
-    "captionZh": "CH CHANYEOL 油管 近 7 天更新：카이형 미안",
-    "cover": "img/offstage/os-yt-BfIUI5QYNmU-1.jpg",
-    "images": [
-      "img/offstage/os-yt-BfIUI5QYNmU-1.jpg"
-    ],
-    "primaryUrl": "https://www.youtube.com/shorts/BfIUI5QYNmU",
-    "primaryLabel": "前往 YouTube 原片 ↗",
-    "secondaryUrl": "",
-    "secondaryLabel": "",
-    "mirrorUrl": "https://search.bilibili.com/all?keyword=%E1%84%8F%E1%85%A1%E1%84%8B%E1%85%B5%E1%84%92%E1%85%A7%E1%86%BC%20%E1%84%86%E1%85%B5%E1%84%8B%E1%85%A1%E1%86%AB",
-    "mirrorLabel": "国内 B站搜原片 ↗"
-  },
-  {
     "id": "os-wb-5367720097090948",
     "date": "2026-11-21",
     "publishedAt": "2026-11-21T15:54:21+08:00",
