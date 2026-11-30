@@ -627,65 +627,6 @@
     "mirrorLabel": ""
   },
   {
-    "id": "os-yt-KFhQaFx_qdk",
-    "date": "2026-11-23",
-    "publishedAt": "2026-11-23T17:30:38+08:00",
-    "kind": "video",
-    "isCha": true,
-    "platform": "YouTube",
-    "badge": "YT Shorts",
-    "members": [
-      "chanyeol"
-    ],
-    "author": "@CHANYEOL",
-    "collab": "",
-    "song": "",
-    "duration": "0:25",
-    "title": "어린이집 아닙니다",
-    "captionOrig": "어린이집 아닙니다",
-    "captionZh": "CH CHANYEOL 油管 近 7 天更新：어린이집 아닙니다",
-    "cover": "img/offstage/os-yt-KFhQaFx_qdk-1.jpg",
-    "images": [
-      "img/offstage/os-yt-KFhQaFx_qdk-1.jpg"
-    ],
-    "primaryUrl": "https://www.youtube.com/shorts/KFhQaFx_qdk",
-    "primaryLabel": "前往 YouTube 原片 ↗",
-    "secondaryUrl": "",
-    "secondaryLabel": "",
-    "mirrorUrl": "https://search.bilibili.com/all?keyword=%EC%96%B4%EB%A6%B0%EC%9D%B4%EC%A7%91%20%EC%95%84%EB%8B%99%EB%8B%88%EB%8B%A4",
-    "mirrorLabel": "国内 B站搜原片 ↗"
-  },
-  {
-    "id": "os-wb-5368461616220829",
-    "date": "2026-11-23",
-    "publishedAt": "2026-11-23T17:00:53+08:00",
-    "kind": "video",
-    "isCha": false,
-    "platform": "微博",
-    "badge": "官号短片",
-    "members": [
-      "kai",
-      "sehun"
-    ],
-    "author": "@weareoneEXO",
-    "collab": "",
-    "song": "《Waking Up The City》",
-    "duration": "0:20",
-    "title": "EXO-KASE 'Waking Up The City' Highligh",
-    "captionOrig": "EXO-KASE 'Waking Up The City' Highlight Medley\n\nEXO-KASE 迷你1辑\n《Waking Up The City》\n➫ 2026.12.01 下午5点 (北京时间)\n\n🎶新歌预约\nQQ音乐： #EXO_KASE#\nEXO #we",
-    "captionZh": "EXO-KASE 'Waking Up The City' Highlight Medley EXO-KASE 迷你1辑 《Waking Up The City》 ➫ 2026.12.01 下午5点 (北京时间) 🎶新歌预约 QQ音乐： EXO weareoneEXO的微博视频",
-    "cover": "img/offstage/os-wb-5368461616220829-1.jpg",
-    "images": [
-      "img/offstage/os-wb-5368461616220829-1.jpg"
-    ],
-    "primaryUrl": "https://m.weibo.cn/detail/5368461616220829",
-    "primaryLabel": "观看原片 ↗",
-    "secondaryUrl": "",
-    "secondaryLabel": "",
-    "mirrorUrl": "https://search.bilibili.com/all?keyword=EXO-KASE%20%EC%97%91%EC%86%8C-%EC%B9%B4%EC%9D%B4%EC%84%B8%ED%9B%88%20'Waking%20Up%20",
-    "mirrorLabel": "国内 B站搜原片 ↗"
-  },
-  {
     "id": "os-wb-5367720097090948",
     "date": "2026-11-21",
     "publishedAt": "2026-11-21T15:54:21+08:00",
