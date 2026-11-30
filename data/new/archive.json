@@ -575,6 +575,149 @@
   ],
   "variety": [
     {
+      "id": "bili-BV112HK6DEsq",
+      "year": 2026,
+      "title": "【都暻秀DAYOFF澳门】say byebye 261018",
+      "kind": "直播录屏",
+      "members": [
+        "do"
+      ],
+      "note": "Bilibili · B站 · 点三口土寸",
+      "url": "https://www.bilibili.com/video/BV112HK6DEsq"
+    },
+    {
+      "id": "bili-BV1cx1QzjEyF",
+      "year": 2026,
+      "title": "[金钟仁] [showuhow] 2013年4月6 서울걸즈컬렉션 RUNWAY(v…",
+      "kind": "直播录屏",
+      "members": [
+        "kai"
+      ],
+      "note": "Bilibili · B站 · 你的老地时光",
+      "url": "https://www.bilibili.com/video/BV1cx1QzjEyF"
+    },
+    {
+      "id": "bili-BV1ta1DzpEcf",
+      "year": 2026,
+      "title": "[金俊勉] [LIVE ON SUHO] 2014年11月17 대중문화예술상 MAMA",
+      "kind": "直播录屏",
+      "members": [
+        "suho"
+      ],
+      "note": "Bilibili · B站 · 你的老地时光",
+      "url": "https://www.bilibili.com/video/BV1ta1DzpEcf"
+    },
+    {
+      "id": "bili-BV18x1Dz4En5",
+      "year": 2026,
+      "title": "[金俊勉] 2014年10月25 Korea Music Wave in Beiji…",
+      "kind": "直播录屏",
+      "members": [
+        "suho"
+      ],
+      "note": "Bilibili · B站 · 你的老地时光",
+      "url": "https://www.bilibili.com/video/BV18x1Dz4En5"
+    },
+    {
+      "id": "bili-BV18319zeExG",
+      "year": 2026,
+      "title": "【CC中字】261130 金钟仁ins直播全程",
+      "kind": "直播录屏",
+      "members": [
+        "kai"
+      ],
+      "note": "Bilibili · B站 · SWEEPS-7",
+      "url": "https://www.bilibili.com/video/BV18319zeExG"
+    },
+    {
+      "id": "bili-BV1T412z3Ex8",
+      "year": 2026,
+      "title": "【R.E.D Reaction】《百分百出品》发车啦~张艺兴这人能处，有事真上！（P…",
+      "kind": "舞台直拍",
+      "members": [
+        "lay"
+      ],
+      "note": "Bilibili · B站 · 卡是这个卡",
+      "url": "https://www.bilibili.com/video/BV1T412z3Ex8"
+    },
+    {
+      "id": "bili-BV1xk1XzWEwH",
+      "year": 2026,
+      "title": "『瓜榜』真做到了日亚换人..礼逼死A2O！金泰妍惨大暴跌？李彩领又疯了！崔叡娜刹不住…",
+      "kind": "舞台直拍",
+      "members": [
+        "group"
+      ],
+      "note": "Bilibili · B站 · 胖泰泰琦琦子q",
+      "url": "https://www.bilibili.com/video/BV1xk1XzWEwH"
+    },
+    {
+      "id": "bili-BV1Qk1SzdELM",
+      "year": 2026,
+      "title": "开头“EXO-L”就忍不住了！kai这一开口要哭死我了",
+      "kind": "舞台直拍",
+      "members": [
+        "kai"
+      ],
+      "note": "Bilibili · B站 · 饮料只喝美式",
+      "url": "https://www.bilibili.com/video/BV1Qk1SzdELM"
+    },
+    {
+      "id": "bili-BV14s12zrEUT",
+      "year": 2026,
+      "title": "【充电专场 | 金钟仁reaction2.0】继续来看金钟仁啦！极致的身体控制力和完…",
+      "kind": "舞台直拍",
+      "members": [
+        "kai"
+      ],
+      "note": "Bilibili · B站 · 自由猫神",
+      "url": "https://www.bilibili.com/video/BV14s12zrEUT"
+    },
+    {
+      "id": "bili-BV1uT1QzbEU6",
+      "year": 2026,
+      "title": "[EXO] [MPD in 2014MAMA] 2014年12月3 SELF CAM…",
+      "kind": "舞台直拍",
+      "members": [
+        "group"
+      ],
+      "note": "Bilibili · B站 · 你的老地时光",
+      "url": "https://www.bilibili.com/video/BV1uT1QzbEU6"
+    },
+    {
+      "id": "bili-BV1ma1DzpEKE",
+      "year": 2026,
+      "title": "EXO 二巡泰国曼谷演唱会 lucky中文版舞台 150621",
+      "kind": "舞台直拍",
+      "members": [
+        "group"
+      ],
+      "note": "Bilibili · B站 · 清晨的阳光在闪耀",
+      "url": "https://www.bilibili.com/video/BV1ma1DzpEKE"
+    },
+    {
+      "id": "bili-BV1hH1jzwEQ9",
+      "year": 2026,
+      "title": "EXO Reaction | 带着舞台印象来看综艺，反差比想象中还要大",
+      "kind": "舞台直拍",
+      "members": [
+        "group"
+      ],
+      "note": "Bilibili · B站 · 麦头麦头",
+      "url": "https://www.bilibili.com/video/BV1hH1jzwEQ9"
+    },
+    {
+      "id": "yt-aaPpldyiCzs",
+      "year": 2026,
+      "title": "[#음중직캠] TXT HUENINGKAI (투모로우바이투게더 휴닝카이) – …",
+      "kind": "舞台直拍",
+      "members": [
+        "kai"
+      ],
+      "note": "YouTube · MBCkpop 舞台",
+      "url": "https://www.youtube.com/watch?v=aaPpldyiCzs"
+    },
+    {
       "id": "bili-BV1ob1mzoE5f",
       "year": 2026,
       "title": "【真4K重制】2018年年末舞台Kai封神名场面，黑色西装加玫瑰花性张力拉满",
