@@ -686,66 +686,6 @@
     "mirrorLabel": "国内 B站搜原片 ↗"
   },
   {
-    "id": "os-do-dingo-261123",
-    "date": "2026-11-23",
-    "kind": "video",
-    "isCha": false,
-    "platform": "YouTube Shorts",
-    "badge": "短片花絮",
-    "members": [
-      "do"
-    ],
-    "author": "@dohkyungsoo_offcl",
-    "collab": "D.O. × Dingo Live",
-    "song": "《Darling》",
-    "duration": "0:32",
-    "title": "都暻秀 Dingo《Darling》录制后台怼脸营业短片",
-    "captionOrig": "지금 딩고에서 Darling 라이브 열심히 준비 중입니다 ❄️",
-    "captionZh": "「我们现在在 Dingo，正在为冬日单曲《Darling》好好准备现场演唱呢。」工作室释出的后台随拍短片。",
-    "primaryUrl": "https://www.youtube.com/@CompanySoosoo/shorts",
-    "primaryLabel": "前往 YouTube 原片 ↗",
-    "secondaryUrl": "",
-    "secondaryLabel": "",
-    "mirrorUrl": "https://m.weibo.cn/detail/5368547830137539",
-    "mirrorLabel": "国内中字直达 ↗",
-    "cover": "img/offstage/os-do-dingo-261123-1.webp",
-    "images": [
-      "img/offstage/os-do-dingo-261123-1.webp",
-      "img/offstage/os-do-dingo-261123-2.webp"
-    ]
-  },
-  {
-    "id": "os-wb-5368374893743142",
-    "date": "2026-11-23",
-    "publishedAt": "2026-11-23T11:16:17+08:00",
-    "kind": "photo",
-    "isCha": false,
-    "platform": "微博",
-    "badge": "多图随拍",
-    "members": [
-      "kai",
-      "sehun"
-    ],
-    "author": "@weareoneEXO",
-    "collab": "",
-    "song": "《Dirty On Me》",
-    "duration": "",
-    "title": "EXO-KASE将通过此次小分队专辑，带来融入两位成员各自风格的Solo歌曲",
-    "captionOrig": "EXO-KASE将通过此次小分队专辑，带来融入两位成员各自风格的Solo歌曲。由KAI演绎的收录曲《Dirty On Me》是一首以钢琴与粗犷鼓点营造出暗黑而充满挑逗性氛围的R&B歌曲，张力十足。SEHUN的Solo曲《Everybody Move》是一首潮流舞曲，歌曲传递出“放",
-    "captionZh": "EXO-KASE将通过此次小分队专辑，带来融入两位成员各自风格的Solo歌曲。由KAI演绎的收录曲《Dirty On Me》是一首以钢琴与粗犷鼓点营造出暗黑而充满挑逗性氛围的R&B歌曲，张力十足。SEHUN的Solo曲《Everybody Move》是一首潮流舞曲，歌曲传递出“放",
-    "cover": "img/offstage/os-wb-5368374893743142-1.jpg",
-    "images": [
-      "img/offstage/os-wb-5368374893743142-1.jpg",
-      "img/offstage/os-wb-5368374893743142-2.jpg"
-    ],
-    "primaryUrl": "https://m.weibo.cn/detail/5368374893743142",
-    "primaryLabel": "查看原帖大图 ↗",
-    "secondaryUrl": "",
-    "secondaryLabel": "",
-    "mirrorUrl": "",
-    "mirrorLabel": ""
-  },
-  {
     "id": "os-wb-5367720097090948",
     "date": "2026-11-21",
     "publishedAt": "2026-11-21T15:54:21+08:00",
