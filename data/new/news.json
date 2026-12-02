@@ -1,5 +1,75 @@
 [
   {
+    "id": "bili-BV19x1CzVE5V",
+    "date": "2026-12-02",
+    "title": "【EXO-KASE】261201 金钟仁&amp;吴世勋 迷你1辑&#x27;Wak…",
+    "summary": "B站 UP 主「草原万乡」上传成员直播录屏：【EXO-KASE】261201 金钟仁&amp;吴世勋 迷你1辑&#x27;Waking Up The City&#x27; Fan Showcase 回归直播回放完整版",
+    "members": [
+      "kai",
+      "sehun"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 草原万乡",
+        "url": "https://www.bilibili.com/video/BV19x1CzVE5V"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV17e16z3EeD",
+    "date": "2026-12-02",
+    "title": "KPOP资讯 2026.12.02｜EXO-KASE 出道、aespa 迪士尼舞台",
+    "summary": "B站 UP 主「随机舞蹈中文站」上传舞台视频：KPOP资讯 2026.12.02｜EXO-KASE 出道、aespa 迪士尼舞台",
+    "members": [
+      "group"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 随机舞蹈中文站",
+        "url": "https://www.bilibili.com/video/BV17e16z3EeD"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1Mi1CzqEbQ",
+    "date": "2026-12-02",
+    "title": "【EXO-KASE】261201 金钟仁&amp;吴世勋 迷你1辑&#x27;Wak…",
+    "summary": "B站 UP 主「草原万乡」上传舞台视频：【EXO-KASE】261201 金钟仁&amp;吴世勋 迷你1辑&#x27;Waking Up The City&#x27; Showcase 舞台直拍视频合集",
+    "members": [
+      "kai",
+      "sehun"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 草原万乡",
+        "url": "https://www.bilibili.com/video/BV1Mi1CzqEbQ"
+      }
+    ]
+  },
+  {
+    "id": "yt-snwShC8aQ_c",
+    "date": "2026-12-02",
+    "title": "Time to Create a Short with Waking Up The …",
+    "summary": "EXO 官方油管更新视频：Time to Create a Short with Waking Up The City #EXO_KASE #WakingUpTheCity",
+    "members": [
+      "group"
+    ],
+    "verification": "official",
+    "channel": "YouTube",
+    "sources": [
+      {
+        "name": "EXO 官方油管",
+        "url": "https://www.youtube.com/watch?v=snwShC8aQ_c"
+      }
+    ]
+  },
+  {
     "id": "bili-BV1F91rz7EHg",
     "date": "2026-12-02",
     "title": "【EXO】Crazy EXO六巡首尔安可11.6",
@@ -47,6 +117,23 @@
       {
         "name": "EXO 官方油管",
         "url": "https://www.youtube.com/watch?v=OX1lCWJi8Vg"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1WD1ezKEn9",
+    "date": "2026-12-01",
+    "title": "【4K高清】160930 边伯贤&#x27;My Turn To Cry&#x27;…",
+    "summary": "B站 UP 主「草原万乡」上传舞台视频：【4K高清】160930 边伯贤&#x27;My Turn To Cry&#x27;舞台直拍@The EXO&#x27;rDIUM 杭州场",
+    "members": [
+      "baekhyun"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 草原万乡",
+        "url": "https://www.bilibili.com/video/BV1WD1ezKEn9"
       }
     ]
   },
