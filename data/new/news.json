@@ -1,5 +1,57 @@
 [
   {
+    "id": "bili-BV1tBkezYEAe",
+    "date": "2026-12-02",
+    "title": "【开吧中字】261202 金钟仁KAI INS直播 全场中字",
+    "summary": "B站 UP 主「百度金钟仁吧_KAIBar」上传成员直播录屏：【开吧中字】261202 金钟仁KAI INS直播 全场中字",
+    "members": [
+      "kai"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 百度金钟仁吧_KAIBar",
+        "url": "https://www.bilibili.com/video/BV1tBkezYEAe"
+      }
+    ]
+  },
+  {
+    "id": "yt-1Fw1nkke2zI",
+    "date": "2026-12-02",
+    "title": "EXO-KASE 엑소-카이세훈 'Waking Up The City' Laun…",
+    "summary": "EXO 官方油管更新视频：EXO-KASE 엑소-카이세훈 'Waking Up The City' Launch Film & Jacket Behind The Scenes",
+    "members": [
+      "kai",
+      "sehun"
+    ],
+    "verification": "official",
+    "channel": "YouTube",
+    "sources": [
+      {
+        "name": "EXO 官方油管",
+        "url": "https://www.youtube.com/watch?v=1Fw1nkke2zI"
+      }
+    ]
+  },
+  {
+    "id": "yt-W5blGx1O3mU",
+    "date": "2026-12-02",
+    "title": "약속 지켰다 #KAl #카이 #EXO #엑소 #weareoneEXO",
+    "summary": "EXO 官方油管更新视频：약속 지켰다 #KAl #카이 #EXO #엑소 #weareoneEXO",
+    "members": [
+      "kai"
+    ],
+    "verification": "official",
+    "channel": "YouTube",
+    "sources": [
+      {
+        "name": "EXO 官方油管",
+        "url": "https://www.youtube.com/watch?v=W5blGx1O3mU"
+      }
+    ]
+  },
+  {
     "id": "bili-BV14FkizMEXQ",
     "date": "2026-12-02",
     "title": "【CC中字】261202 金钟仁ins直播全程",
