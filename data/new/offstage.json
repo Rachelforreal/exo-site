@@ -1,5 +1,35 @@
 [
   {
+    "id": "os-yt-qGRo4GFP5Qc",
+    "date": "2026-12-03",
+    "publishedAt": "2026-12-03T22:02:57+08:00",
+    "kind": "video",
+    "isCha": true,
+    "platform": "YouTube",
+    "badge": "YT Shorts",
+    "members": [
+      "kai",
+      "sehun"
+    ],
+    "author": "@weareoneEXO",
+    "collab": "",
+    "song": "",
+    "duration": "0:25",
+    "title": "Waking Up #EXO_KASE #EXO  #weareoneEXO #WakingUp",
+    "captionOrig": "Waking Up #EXO_KASE #EXO  #weareoneEXO #WakingUpTheCity #EXO_KASE_WakingUpTheCity",
+    "captionZh": "EXO 官方油管 近 7 天更新：Waking Up #EXO_KASE #EXO  #weareoneEXO #WakingUpTheCity #EXO_KASE_WakingUpTheCity",
+    "cover": "img/offstage/os-yt-qGRo4GFP5Qc-1.jpg",
+    "images": [
+      "img/offstage/os-yt-qGRo4GFP5Qc-1.jpg"
+    ],
+    "primaryUrl": "https://www.youtube.com/shorts/qGRo4GFP5Qc",
+    "primaryLabel": "前往 YouTube 原片 ↗",
+    "secondaryUrl": "",
+    "secondaryLabel": "",
+    "mirrorUrl": "https://search.bilibili.com/all?keyword=Waking%20Up%20%23EXO_KASE%20%23EXO%20%20%23w",
+    "mirrorLabel": "国内 B站搜原片 ↗"
+  },
+  {
     "id": "os-yt-4_JIkh8CYGQ",
     "date": "2026-12-03",
     "publishedAt": "2026-12-03T19:07:38+08:00",
