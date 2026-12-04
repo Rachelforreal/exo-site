@@ -738,65 +738,6 @@
     "mirrorLabel": "国内 B站搜原片 ↗"
   },
   {
-    "id": "os-yt-ftwDC_MAZXQ",
-    "date": "2026-11-27",
-    "publishedAt": "2026-11-27T17:30:09+08:00",
-    "kind": "video",
-    "isCha": true,
-    "platform": "YouTube",
-    "badge": "YT Shorts",
-    "members": [
-      "chanyeol"
-    ],
-    "author": "@CHANYEOL",
-    "collab": "",
-    "song": "",
-    "duration": "0:25",
-    "title": "수호 형 눈감아",
-    "captionOrig": "수호 형 눈감아",
-    "captionZh": "CH CHANYEOL 油管 近 7 天更新：수호 형 눈감아",
-    "cover": "img/offstage/os-yt-ftwDC_MAZXQ-1.jpg",
-    "images": [
-      "img/offstage/os-yt-ftwDC_MAZXQ-1.jpg"
-    ],
-    "primaryUrl": "https://www.youtube.com/shorts/ftwDC_MAZXQ",
-    "primaryLabel": "前往 YouTube 原片 ↗",
-    "secondaryUrl": "",
-    "secondaryLabel": "",
-    "mirrorUrl": "https://search.bilibili.com/all?keyword=%E1%84%89%E1%85%AE%E1%84%92%E1%85%A9%20%E1%84%92%E1%85%A7%E1%86%BC%20%E1%84%82%E1%85%AE%E1%86%AB%E1%84%80%E1%85%A1%E1%86%B7%E1%84%8B%E1%85%A1",
-    "mirrorLabel": "国内 B站搜原片 ↗"
-  },
-  {
-    "id": "os-wb-5369911056531558",
-    "date": "2026-11-27",
-    "publishedAt": "2026-11-27T17:00:26+08:00",
-    "kind": "video",
-    "isCha": false,
-    "platform": "微博",
-    "badge": "官号短片",
-    "members": [
-      "kai",
-      "sehun"
-    ],
-    "author": "@weareoneEXO",
-    "collab": "",
-    "song": "《Waking Up The City》",
-    "duration": "0:20",
-    "title": "EXO-KASE《Waking Up The City》MV Teaser\ud83c",
-    "captionOrig": "EXO-KASE《Waking Up The City》MV Teaser🎬\n\nEXO-KASE 迷你1辑\n《Waking Up The City》\n➫ 2026.12.01 下午5点 (北京时间)\n\n🎶新歌预约\nQQ音乐： QQ音乐：EXO-KASE《Waking Up T",
-    "captionZh": "EXO-KASE《Waking Up The City》MV Teaser🎬 EXO-KASE 迷你1辑 《Waking Up The City》 ➫ 2026.12.01 下午5点 (北京时间) 🎶新歌预约 QQ音乐： QQ音乐：EXO-KASE《Waking Up The",
-    "cover": "img/offstage/os-wb-5369911056531558-1.jpg",
-    "images": [
-      "img/offstage/os-wb-5369911056531558-1.jpg"
-    ],
-    "primaryUrl": "https://m.weibo.cn/detail/5369911056531558",
-    "primaryLabel": "观看原片 ↗",
-    "secondaryUrl": "",
-    "secondaryLabel": "",
-    "mirrorUrl": "",
-    "mirrorLabel": ""
-  },
-  {
     "id": "os-wb-5367720097090948",
     "date": "2026-11-21",
     "publishedAt": "2026-11-21T15:54:21+08:00",
