@@ -1,5 +1,129 @@
 [
   {
+    "id": "bili-BV1TikpzKEhc",
+    "date": "2026-12-04",
+    "title": "[朴灿烈] [apple blossom] 2013年4月15 광저우공항 찬열잌ㅋ…",
+    "summary": "B站 UP 主「你的老地时光」上传成员直播录屏：[朴灿烈] [apple blossom] 2013年4月15 광저우공항 찬열잌ㅋㅋㅋ(130415 Guangzhou airport Chanyeol)",
+    "members": [
+      "chanyeol"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 你的老地时光",
+        "url": "https://www.bilibili.com/video/BV1TikpzKEhc"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1MikpzKEPj",
+    "date": "2026-12-04",
+    "title": "[朴灿烈] 2013年7月11 SBS Power FM－Cultwo Show-l…",
+    "summary": "B站 UP 主「你的老地时光」上传成员直播录屏：[朴灿烈] 2013年7月11 SBS Power FM－Cultwo Show-la soiree",
+    "members": [
+      "chanyeol"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 你的老地时光",
+        "url": "https://www.bilibili.com/video/BV1MikpzKEPj"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1eWkpz5ESA",
+    "date": "2026-12-04",
+    "title": "著名日棍舞！世勋唯一百万且断层百万！伯贤前四占三！8人在榜！XIUMIN艺兴嘟嘟灿烈…",
+    "summary": "B站 UP 主「亦秋一冬」上传舞台视频：著名日棍舞！世勋唯一百万且断层百万！伯贤前四占三！8人在榜！XIUMIN艺兴嘟嘟灿烈KAI人手两支！时隔10年6个月再看EXO《人工爱》油管直拍排名TOP15！",
+    "members": [
+      "xiumin",
+      "lay",
+      "baekhyun",
+      "chanyeol",
+      "kai",
+      "sehun"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 亦秋一冬",
+        "url": "https://www.bilibili.com/video/BV1eWkpz5ESA"
+      }
+    ]
+  },
+  {
+    "id": "yt--uD9JLNqb78",
+    "date": "2026-12-04",
+    "title": "𝐎𝐧 𝐌𝐲 𝐖𝐚𝐲 𝐭𝐨 𝐘𝐨𝐮",
+    "summary": "BAEKHYUN 个人油管更新视频：𝐎𝐧 𝐌𝐲 𝐖𝐚𝐲 𝐭𝐨 𝐘𝐨𝐮",
+    "members": [
+      "baekhyun"
+    ],
+    "verification": "official",
+    "channel": "YouTube",
+    "sources": [
+      {
+        "name": "BAEKHYUN 个人油管",
+        "url": "https://www.youtube.com/watch?v=-uD9JLNqb78"
+      }
+    ]
+  },
+  {
+    "id": "yt-jBmpCLcFp9w",
+    "date": "2026-12-04",
+    "title": "⬇️⬇️ #EXO_KASE #EXO #weareoneEXO #WakingUp…",
+    "summary": "EXO 官方油管更新视频：⬇️⬇️ #EXO_KASE #EXO #weareoneEXO #WakingUpTheCity #EXO_KASE_WakingUpTheCity",
+    "members": [
+      "group"
+    ],
+    "verification": "official",
+    "channel": "YouTube",
+    "sources": [
+      {
+        "name": "EXO 官方油管",
+        "url": "https://www.youtube.com/watch?v=jBmpCLcFp9w"
+      }
+    ]
+  },
+  {
+    "id": "yt-XXqqEC31wb0",
+    "date": "2026-12-04",
+    "title": "low low low #EXO_KASE #EXO #weareoneEXO #W…",
+    "summary": "EXO 官方油管更新视频：low low low #EXO_KASE #EXO #weareoneEXO #WakingUpTheCity #EXO_KASE_WakingUpTheCity",
+    "members": [
+      "group"
+    ],
+    "verification": "official",
+    "channel": "YouTube",
+    "sources": [
+      {
+        "name": "EXO 官方油管",
+        "url": "https://www.youtube.com/watch?v=XXqqEC31wb0"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1CLk6zkEDR",
+    "date": "2026-12-03",
+    "title": "#2026音乐年度盘点 张艺兴！！！",
+    "summary": "B站 UP 主「恒真是fy」上传舞台视频：#2026音乐年度盘点 张艺兴！！！",
+    "members": [
+      "lay"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 恒真是fy",
+        "url": "https://www.bilibili.com/video/BV1CLk6zkEDR"
+      }
+    ]
+  },
+  {
     "id": "yt-qGRo4GFP5Qc",
     "date": "2026-12-03",
     "title": "Waking Up #EXO_KASE #EXO  #weareoneEXO #Wa…",
