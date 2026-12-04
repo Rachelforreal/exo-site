@@ -1,5 +1,94 @@
 [
   {
+    "id": "os-yt-kHUhd7QBk2g",
+    "date": "2026-12-04",
+    "publishedAt": "2026-12-04T21:37:40+08:00",
+    "kind": "video",
+    "isCha": true,
+    "platform": "YouTube",
+    "badge": "YT Shorts",
+    "members": [
+      "kai",
+      "sehun"
+    ],
+    "author": "@weareoneEXO",
+    "collab": "",
+    "song": "",
+    "duration": "0:25",
+    "title": "내려가볼게 #EXO_KASE #EXO #weareoneEXO #WakingUpTheCi",
+    "captionOrig": "내려가볼게 #EXO_KASE #EXO #weareoneEXO #WakingUpTheCity #EXO_KASE_WakingUpTheCity",
+    "captionZh": "EXO 官方油管 近 7 天更新：내려가볼게 #EXO_KASE #EXO #weareoneEXO #WakingUpTheCity #EXO_KASE_WakingUpTheCity",
+    "cover": "img/offstage/os-yt-kHUhd7QBk2g-1.jpg",
+    "images": [
+      "img/offstage/os-yt-kHUhd7QBk2g-1.jpg"
+    ],
+    "primaryUrl": "https://www.youtube.com/shorts/kHUhd7QBk2g",
+    "primaryLabel": "前往 YouTube 原片 ↗",
+    "secondaryUrl": "",
+    "secondaryLabel": "",
+    "mirrorUrl": "https://search.bilibili.com/all?keyword=%EB%82%B4%EB%A0%A4%EA%B0%80%EB%B3%BC%EA%B2%8C%20%23EXO_KASE%20%23EXO%20%23weareo",
+    "mirrorLabel": "国内 B站搜原片 ↗"
+  },
+  {
+    "id": "os-yt-HIkOzjZfxMg",
+    "date": "2026-12-04",
+    "publishedAt": "2026-12-04T21:33:02+08:00",
+    "kind": "video",
+    "isCha": true,
+    "platform": "YouTube",
+    "badge": "YT Shorts",
+    "members": [
+      "kai",
+      "sehun"
+    ],
+    "author": "@weareoneEXO",
+    "collab": "",
+    "song": "",
+    "duration": "0:25",
+    "title": "우리 어때 #EXO_KASE #EXO #weareoneEXO #WakingUpTheCi",
+    "captionOrig": "우리 어때 #EXO_KASE #EXO #weareoneEXO #WakingUpTheCity #EXO_KASE_WakingUpTheCity",
+    "captionZh": "EXO 官方油管 近 7 天更新：우리 어때 #EXO_KASE #EXO #weareoneEXO #WakingUpTheCity #EXO_KASE_WakingUpTheCity",
+    "cover": "img/offstage/os-yt-HIkOzjZfxMg-1.jpg",
+    "images": [
+      "img/offstage/os-yt-HIkOzjZfxMg-1.jpg"
+    ],
+    "primaryUrl": "https://www.youtube.com/shorts/HIkOzjZfxMg",
+    "primaryLabel": "前往 YouTube 原片 ↗",
+    "secondaryUrl": "",
+    "secondaryLabel": "",
+    "mirrorUrl": "https://search.bilibili.com/all?keyword=%EC%9A%B0%EB%A6%AC%20%EC%96%B4%EB%95%8C%20%23EXO_KASE%20%23EXO%20%23weareo",
+    "mirrorLabel": "国内 B站搜原片 ↗"
+  },
+  {
+    "id": "os-yt-sawOKGR3qPg",
+    "date": "2026-12-04",
+    "publishedAt": "2026-12-04T21:00:12+08:00",
+    "kind": "video",
+    "isCha": false,
+    "platform": "YouTube",
+    "badge": "YouTube",
+    "members": [
+      "group"
+    ],
+    "author": "@weareoneEXO",
+    "collab": "",
+    "song": "",
+    "duration": "Shorts",
+    "title": "EXO PLANET #6 - EXhOrizon [dot] - Recap Video",
+    "captionOrig": "EXO PLANET #6 - EXhOrizon [dot] - Recap Video",
+    "captionZh": "EXO 官方油管 近 7 天更新：EXO PLANET #6 - EXhOrizon [dot] - Recap Video",
+    "cover": "img/offstage/os-yt-sawOKGR3qPg-1.jpg",
+    "images": [
+      "img/offstage/os-yt-sawOKGR3qPg-1.jpg"
+    ],
+    "primaryUrl": "https://www.youtube.com/watch?v=sawOKGR3qPg",
+    "primaryLabel": "前往 YouTube 原片 ↗",
+    "secondaryUrl": "",
+    "secondaryLabel": "",
+    "mirrorUrl": "https://search.bilibili.com/all?keyword=EXO%20PLANET%20%236%20-%20EXhOrizon%20%5Bd",
+    "mirrorLabel": "国内 B站搜原片 ↗"
+  },
+  {
     "id": "os-yt--uD9JLNqb78",
     "date": "2026-12-04",
     "publishedAt": "2026-12-04T12:00:37+08:00",
