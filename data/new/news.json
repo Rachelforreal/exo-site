@@ -1,5 +1,420 @@
 [
   {
+    "id": "bili-BV15qkhzqEHo",
+    "date": "2026-12-05",
+    "title": "今天依然帅炸了！EXO小分队金钟仁&amp;吴世勋《WakingUpTheCity》…",
+    "summary": "B站 UP 主「剁头使我神清气爽」上传成员直播录屏：今天依然帅炸了！EXO小分队金钟仁&amp;吴世勋《WakingUpTheCity》最新打歌舞台！",
+    "members": [
+      "kai",
+      "sehun"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 剁头使我神清气爽",
+        "url": "https://www.bilibili.com/video/BV15qkhzqEHo"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1jJkez2EiU",
+    "date": "2026-12-05",
+    "title": "【吴世勋】Waking Up The City 1205舞台",
+    "summary": "B站 UP 主「停云暮霭」上传成员直播录屏：【吴世勋】Waking Up The City 1205舞台",
+    "members": [
+      "sehun"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 停云暮霭",
+        "url": "https://www.bilibili.com/video/BV1jJkez2EiU"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1f4khzVERC",
+    "date": "2026-12-05",
+    "title": "[金俊勉] [overjoyed] 2014年8月30 EXO THE LOST P…",
+    "summary": "B站 UP 主「你的老地时光」上传成员直播录屏：[金俊勉] [overjoyed] 2014年8月30 EXO THE LOST PLANET in Guangzhou",
+    "members": [
+      "suho"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 你的老地时光",
+        "url": "https://www.bilibili.com/video/BV1f4khzVERC"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1f4khzVEqC",
+    "date": "2026-12-05",
+    "title": "[金俊勉] [upperclass] 2014年11月24+VCR+校园录制",
+    "summary": "B站 UP 主「你的老地时光」上传成员直播录屏：[金俊勉] [upperclass] 2014年11月24+VCR+校园录制",
+    "members": [
+      "suho"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 你的老地时光",
+        "url": "https://www.bilibili.com/video/BV1f4khzVEqC"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV11XkbzmEj5",
+    "date": "2026-12-05",
+    "title": "朴灿烈《Song For You》超超音波舞台 261205",
+    "summary": "B站 UP 主「苦茶籽乱fly」上传成员直播录屏：朴灿烈《Song For You》超超音波舞台 261205",
+    "members": [
+      "chanyeol"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 苦茶籽乱fly",
+        "url": "https://www.bilibili.com/video/BV11XkbzmEj5"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1SkkbzsEBE",
+    "date": "2026-12-05",
+    "title": "【边伯贤】261204-05 Fromm直播回放完整版|下班路直播|一起回家 手臂肌…",
+    "summary": "B站 UP 主「草原万乡」上传成员直播录屏：【边伯贤】261204-05 Fromm直播回放完整版|下班路直播|一起回家 手臂肌肉 深夜吃播 直到没电下播",
+    "members": [
+      "baekhyun"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 草原万乡",
+        "url": "https://www.bilibili.com/video/BV1SkkbzsEBE"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1JKkazmEfH",
+    "date": "2026-12-05",
+    "title": "大半夜看边伯贤的直播 憋笑真的很难受  手机没电了 但是直播还在继续",
+    "summary": "B站 UP 主「BEON_Kyoong尼」上传成员直播录屏：大半夜看边伯贤的直播 憋笑真的很难受  手机没电了 但是直播还在继续",
+    "members": [
+      "baekhyun"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · BEON_Kyoong尼",
+        "url": "https://www.bilibili.com/video/BV1JKkazmEfH"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV13cCAzHE73",
+    "date": "2026-12-05",
+    "title": "边伯贤261205凌晨声乐课下课直播＆吃播",
+    "summary": "B站 UP 主「Jessica_0917」上传成员直播录屏：边伯贤261205凌晨声乐课下课直播＆吃播",
+    "members": [
+      "baekhyun"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · Jessica_0917",
+        "url": "https://www.bilibili.com/video/BV13cCAzHE73"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1SekezKEFF",
+    "date": "2026-12-05",
+    "title": "【4k】【EXO-KASE|金钟仁吴世勋】首张迷你专辑《Waking Up The …",
+    "summary": "B站 UP 主「EXO安利小社」上传舞台视频：【4k】【EXO-KASE|金钟仁吴世勋】首张迷你专辑《Waking Up The City》音乐中心打歌舞台远景直拍｜MBC 261205",
+    "members": [
+      "kai",
+      "sehun"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · EXO安利小社",
+        "url": "https://www.bilibili.com/video/BV1SekezKEFF"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1GmkYzBE57",
+    "date": "2026-12-05",
+    "title": "丝滑舞步与极致操控！吴世勋 Waking Up The City 直拍 Show！M…",
+    "summary": "B站 UP 主「吴世勋吧_Ohsehunbar」上传舞台视频：丝滑舞步与极致操控！吴世勋 Waking Up The City 直拍 Show！MusicCore",
+    "members": [
+      "sehun"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 吴世勋吧_Ohsehunbar",
+        "url": "https://www.bilibili.com/video/BV1GmkYzBE57"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1kKkezsEfq",
+    "date": "2026-12-05",
+    "title": "261205 EXO-KASE - Waking Up The City @ 音乐中心",
+    "summary": "B站 UP 主「Kpop大直拍」上传舞台视频：261205 EXO-KASE - Waking Up The City @ 音乐中心",
+    "members": [
+      "group"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · Kpop大直拍",
+        "url": "https://www.bilibili.com/video/BV1kKkezsEfq"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1ctkYzHEDD",
+    "date": "2026-12-05",
+    "title": "【吴世勋】Yeah we out of control！EXO-KASE showc…",
+    "summary": "B站 UP 主「吴世勋吧_Ohsehunbar」上传舞台视频：【吴世勋】Yeah we out of control！EXO-KASE showcase 粉丝直拍",
+    "members": [
+      "sehun"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 吴世勋吧_Ohsehunbar",
+        "url": "https://www.bilibili.com/video/BV1ctkYzHEDD"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1WpkYzREJG",
+    "date": "2026-12-05",
+    "title": "章昊跳了exo初雪，最有节日氛围的一集，他真的好知道自己怎么样最漂亮！整个人又香又甜…",
+    "summary": "B站 UP 主「云迪儿敏敏」上传舞台视频：章昊跳了exo初雪，最有节日氛围的一集，他真的好知道自己怎么样最漂亮！整个人又香又甜可可爱爱！",
+    "members": [
+      "group"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 云迪儿敏敏",
+        "url": "https://www.bilibili.com/video/BV1WpkYzREJG"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1fvkYz1Ews",
+    "date": "2026-12-05",
+    "title": "【EXO-KASE】MBC音乐中心打歌舞台物料合集 261205",
+    "summary": "B站 UP 主「casebycase_」上传舞台视频：【EXO-KASE】MBC音乐中心打歌舞台物料合集 261205",
+    "members": [
+      "group"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · casebycase_",
+        "url": "https://www.bilibili.com/video/BV1fvkYz1Ews"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1gMkYzNEH5",
+    "date": "2026-12-05",
+    "title": "EXO金钟仁 &amp; 吴世勋 出道曲《Waking Up The City》26…",
+    "summary": "B站 UP 主「爱豆安利所」上传舞台视频：EXO金钟仁 &amp; 吴世勋 出道曲《Waking Up The City》261205 出道舞台",
+    "members": [
+      "kai",
+      "sehun"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 爱豆安利所",
+        "url": "https://www.bilibili.com/video/BV1gMkYzNEH5"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1TGkYzaEoZ",
+    "date": "2026-12-05",
+    "title": "【4K直拍】【EXO-KASE】【吴世勋】《Waking Up The City》2…",
+    "summary": "B站 UP 主「咕嘎爱吃飯」上传舞台视频：【4K直拍】【EXO-KASE】【吴世勋】《Waking Up The City》261205音乐中心打歌舞台！",
+    "members": [
+      "sehun"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 咕嘎爱吃飯",
+        "url": "https://www.bilibili.com/video/BV1TGkYzaEoZ"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1U3kYzAErN",
+    "date": "2026-12-05",
+    "title": "【4K】【金钟仁直拍】【EXO-KASE】《Waking Up The City》2…",
+    "summary": "B站 UP 主「咕嘎爱吃飯」上传舞台视频：【4K】【金钟仁直拍】【EXO-KASE】《Waking Up The City》261205",
+    "members": [
+      "kai"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 咕嘎爱吃飯",
+        "url": "https://www.bilibili.com/video/BV1U3kYzAErN"
+      }
+    ]
+  },
+  {
+    "id": "yt-_5mAuqXM_Pw",
+    "date": "2026-12-05",
+    "title": "EXO-KASE (엑소-카이세훈) - Waking Up The City | …",
+    "summary": "MBCkpop 舞台更新视频：EXO-KASE (엑소-카이세훈) - Waking Up The City | Show! MusicCore | MBC261205방송",
+    "members": [
+      "kai",
+      "sehun"
+    ],
+    "verification": "media",
+    "channel": "YouTube",
+    "sources": [
+      {
+        "name": "MBCkpop 舞台",
+        "url": "https://www.youtube.com/watch?v=_5mAuqXM_Pw"
+      }
+    ]
+  },
+  {
+    "id": "yt-EDBFOUo7LWY",
+    "date": "2026-12-05",
+    "title": "[#음중풀캠] EXO-KASE (엑소-카이세훈) – Waking Up The…",
+    "summary": "MBCkpop 舞台更新视频：[#음중풀캠] EXO-KASE (엑소-카이세훈) – Waking Up The City FullCam | 쇼! 음악중심 | MBC261205",
+    "members": [
+      "kai",
+      "sehun"
+    ],
+    "verification": "media",
+    "channel": "YouTube",
+    "sources": [
+      {
+        "name": "MBCkpop 舞台",
+        "url": "https://www.youtube.com/watch?v=EDBFOUo7LWY"
+      }
+    ]
+  },
+  {
+    "id": "yt-Q7UZAKbU62s",
+    "date": "2026-12-05",
+    "title": "[#음중직캠] EXO-KASE KAI (엑소-카이세훈 카이) – Waking…",
+    "summary": "MBCkpop 舞台更新视频：[#음중직캠] EXO-KASE KAI (엑소-카이세훈 카이) – Waking Up The City FanCam | 쇼! 음악중심 | MBC261205",
+    "members": [
+      "kai",
+      "sehun"
+    ],
+    "verification": "media",
+    "channel": "YouTube",
+    "sources": [
+      {
+        "name": "MBCkpop 舞台",
+        "url": "https://www.youtube.com/watch?v=Q7UZAKbU62s"
+      }
+    ]
+  },
+  {
+    "id": "yt-MSzSX-1h2po",
+    "date": "2026-12-05",
+    "title": "[#음중직캠] EXO-KASE SEHUN (엑소-카이세훈 세훈) – Waki…",
+    "summary": "MBCkpop 舞台更新视频：[#음중직캠] EXO-KASE SEHUN (엑소-카이세훈 세훈) – Waking Up The City FanCam | 쇼! 음악중심 | MBC261205",
+    "members": [
+      "kai",
+      "sehun"
+    ],
+    "verification": "media",
+    "channel": "YouTube",
+    "sources": [
+      {
+        "name": "MBCkpop 舞台",
+        "url": "https://www.youtube.com/watch?v=MSzSX-1h2po"
+      }
+    ]
+  },
+  {
+    "id": "yt-fI3DMGxfBr8",
+    "date": "2026-12-05",
+    "title": "머리 어깨 무릎 발~",
+    "summary": "XIUMIN 个人油管更新视频：머리 어깨 무릎 발~",
+    "members": [
+      "xiumin"
+    ],
+    "verification": "official",
+    "channel": "YouTube",
+    "sources": [
+      {
+        "name": "XIUMIN 个人油管",
+        "url": "https://www.youtube.com/watch?v=fI3DMGxfBr8"
+      }
+    ]
+  },
+  {
+    "id": "yt-dSZrtabQIY8",
+    "date": "2026-12-05",
+    "title": "Waking Up The City w/ SION YUSHI @NCTWISH",
+    "summary": "EXO 官方油管更新视频：Waking Up The City w/ SION YUSHI @NCTWISH",
+    "members": [
+      "group"
+    ],
+    "verification": "official",
+    "channel": "YouTube",
+    "sources": [
+      {
+        "name": "EXO 官方油管",
+        "url": "https://www.youtube.com/watch?v=dSZrtabQIY8"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1sxkxzzEWh",
+    "date": "2026-12-04",
+    "title": "261205边伯贤直播跳bambi 你没见过的版本",
+    "summary": "B站 UP 主「BEON_Kyoong尼」上传成员直播录屏：261205边伯贤直播跳bambi 你没见过的版本",
+    "members": [
+      "baekhyun"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · BEON_Kyoong尼",
+        "url": "https://www.bilibili.com/video/BV1sxkxzzEWh"
+      }
+    ]
+  },
+  {
     "id": "bili-BV1vPkxz9EWh",
     "date": "2026-12-04",
     "title": "EXO小分队首打歌舞台！吴世勋&amp;KAI《WALKING UP THE CIT…",
@@ -6343,6 +6758,40 @@
     "category": "stage",
     "images": [
       "img/members/chen.webp"
+    ]
+  },
+  {
+    "id": "bili-BV1uwHK6QEFk",
+    "date": "2026-10-24",
+    "title": "【都暻秀】DAY OFF 澳门场演唱会2026.10.18全程（自存）",
+    "summary": "B站 UP 主「爱丽酱像是一款面包酱」上传成员直播录屏：【都暻秀】DAY OFF 澳门场演唱会2026.10.18全程（自存）",
+    "members": [
+      "do"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 爱丽酱像是一款面包酱",
+        "url": "https://www.bilibili.com/video/BV1uwHK6QEFk"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1E1HT63Eh3",
+    "date": "2026-10-24",
+    "title": "都暻秀二巡首尔场day 1 流星坠落，我不行了，刚刚在看百日的郎君又回来弄视频，看完…",
+    "summary": "B站 UP 主「taco见过都暻秀四次版」上传成员直播录屏：都暻秀二巡首尔场day 1 流星坠落，我不行了，刚刚在看百日的郎君又回来弄视频，看完世子又看嘟嘟本人，就感觉有一种反差，真的好萌！🥰",
+    "members": [
+      "do"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · taco见过都暻秀四次版",
+        "url": "https://www.bilibili.com/video/BV1E1HT63Eh3"
+      }
     ]
   },
   {
