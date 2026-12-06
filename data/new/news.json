@@ -1,5 +1,347 @@
 [
   {
+    "id": "bili-BV17ZCMzmEfQ",
+    "date": "2026-12-06",
+    "title": "【PLAVE】261206 河玟直播唱了《初雪》（原唱：EXO）｜wvs语音直播",
+    "summary": "B站 UP 主「冰菠萝棒菠萝_」上传成员直播录屏：【PLAVE】261206 河玟直播唱了《初雪》（原唱：EXO）｜wvs语音直播",
+    "members": [
+      "group"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 冰菠萝棒菠萝_",
+        "url": "https://www.bilibili.com/video/BV17ZCMzmEfQ"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV13cCAzHEYU",
+    "date": "2026-12-06",
+    "title": "【张艺兴】专场reaction全域深耕！多栖艺人！舞台、创作、演技皆有力量！",
+    "summary": "B站 UP 主「鸭鸭毒毒卷」上传舞台视频：【张艺兴】专场reaction全域深耕！多栖艺人！舞台、创作、演技皆有力量！",
+    "members": [
+      "lay"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 鸭鸭毒毒卷",
+        "url": "https://www.bilibili.com/video/BV13cCAzHEYU"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1XUCuzkEYZ",
+    "date": "2026-12-06",
+    "title": "【4k】【EXO-KASE|金钟仁吴世勋】首张迷你专辑《Waking Up The …",
+    "summary": "B站 UP 主「EXO安利小社」上传舞台视频：【4k】【EXO-KASE|金钟仁吴世勋】首张迷你专辑《Waking Up The City》人气歌谣打歌舞台｜SBS 261206",
+    "members": [
+      "kai",
+      "sehun"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · EXO安利小社",
+        "url": "https://www.bilibili.com/video/BV1XUCuzkEYZ"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1JRCMzSEy4",
+    "date": "2026-12-06",
+    "title": "261206 EXO-KASE - Waking Up The City @ 人气歌谣",
+    "summary": "B站 UP 主「Kpop大直拍」上传舞台视频：261206 EXO-KASE - Waking Up The City @ 人气歌谣",
+    "members": [
+      "group"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · Kpop大直拍",
+        "url": "https://www.bilibili.com/video/BV1JRCMzSEy4"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1pmCMzsEHG",
+    "date": "2026-12-06",
+    "title": "【EXO-KASE reaction】 MV/初舞台/打歌舞台/直拍，细看看到底如何",
+    "summary": "B站 UP 主「每天吃火锅kkk」上传舞台视频：【EXO-KASE reaction】 MV/初舞台/打歌舞台/直拍，细看看到底如何",
+    "members": [
+      "group"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 每天吃火锅kkk",
+        "url": "https://www.bilibili.com/video/BV1pmCMzsEHG"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1GhCMzTEBN",
+    "date": "2026-12-06",
+    "title": "2026年的EXO狼与美女冠军全体直拍…..爽到整个商场欢呼是什么感觉！",
+    "summary": "B站 UP 主「Ryo-o」上传舞台视频：2026年的EXO狼与美女冠军全体直拍…..爽到整个商场欢呼是什么感觉！",
+    "members": [
+      "group"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · Ryo-o",
+        "url": "https://www.bilibili.com/video/BV1GhCMzTEBN"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1exCMzzE3W",
+    "date": "2026-12-06",
+    "title": "吴世勋你说人生的意义是什么呢？黑发皮衣男惊现人气歌谣舞台！",
+    "summary": "B站 UP 主「吴世勋吧_Ohsehunbar」上传舞台视频：吴世勋你说人生的意义是什么呢？黑发皮衣男惊现人气歌谣舞台！",
+    "members": [
+      "sehun"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 吴世勋吧_Ohsehunbar",
+        "url": "https://www.bilibili.com/video/BV1exCMzzE3W"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1E9yZztEBY",
+    "date": "2026-12-06",
+    "title": "120708 EXO-K 春川公演 MAMA FOCUS CHANYEOL",
+    "summary": "B站 UP 主「小kid菇凉」上传舞台视频：120708 EXO-K 春川公演 MAMA FOCUS CHANYEOL",
+    "members": [
+      "chanyeol"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 小kid菇凉",
+        "url": "https://www.bilibili.com/video/BV1E9yZztEBY"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1wVk4zqEZB",
+    "date": "2026-12-06",
+    "title": "【8K120帧】经典就是百看不厌！EXO - 咆哮，经典舞台旋转小火锅，Kpop经典…",
+    "summary": "B站 UP 主「Mm_呦呦」上传舞台视频：【8K120帧】经典就是百看不厌！EXO - 咆哮，经典舞台旋转小火锅，Kpop经典年末舞台回顾，2013歌谣大战",
+    "members": [
+      "group"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · Mm_呦呦",
+        "url": "https://www.bilibili.com/video/BV1wVk4zqEZB"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1heCMzNEED",
+    "date": "2026-12-06",
+    "title": "三大男团精彩舞台合集｜ENHYPEN、EXO-KASE、KEYVITU｜人气歌谣 I…",
+    "summary": "B站 UP 主「韩流音乐站KPOPSTATION」上传舞台视频：三大男团精彩舞台合集｜ENHYPEN、EXO-KASE、KEYVITU｜人气歌谣 INKIGAYO [261206] #KPOP",
+    "members": [
+      "group"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 韩流音乐站KPOPSTATION",
+        "url": "https://www.bilibili.com/video/BV1heCMzNEED"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1UvCMzaEEM",
+    "date": "2026-12-06",
+    "title": "EXO金钟仁 &amp; 吴世勋 出道曲《Waking Up The City》26…",
+    "summary": "B站 UP 主「爱豆安利所」上传舞台视频：EXO金钟仁 &amp; 吴世勋 出道曲《Waking Up The City》261206 出道舞台",
+    "members": [
+      "kai",
+      "sehun"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 爱豆安利所",
+        "url": "https://www.bilibili.com/video/BV1UvCMzaEEM"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1NbC3zNEwQ",
+    "date": "2026-12-06",
+    "title": "专属点播|EXO宝藏舞台欣赏！大家银发都好惊艳！",
+    "summary": "B站 UP 主「打个蘸水_吧」上传舞台视频：专属点播|EXO宝藏舞台欣赏！大家银发都好惊艳！",
+    "members": [
+      "group"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 打个蘸水_吧",
+        "url": "https://www.bilibili.com/video/BV1NbC3zNEwQ"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1qUCwz8E6K",
+    "date": "2026-12-05",
+    "title": "261205 EST翻唱KAI/金钟仁《Mmmh》WilliamEst演唱会Day1",
+    "summary": "B站 UP 主「YOLO-_-YOLO_」上传成员直播录屏：261205 EST翻唱KAI/金钟仁《Mmmh》WilliamEst演唱会Day1",
+    "members": [
+      "kai"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · YOLO-_-YOLO_",
+        "url": "https://www.bilibili.com/video/BV1qUCwz8E6K"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1FhkYzJEhh",
+    "date": "2026-12-05",
+    "title": "【朴灿烈CHANYEOL】20261205日专2《Song For You》节目打歌…",
+    "summary": "B站 UP 主「MySideChanyeol」上传成员直播录屏：【朴灿烈CHANYEOL】20261205日专2《Song For You》节目打歌现场，现场真的太棒了太有质感了，完全听爽了~~",
+    "members": [
+      "chanyeol"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · MySideChanyeol",
+        "url": "https://www.bilibili.com/video/BV1FhkYzJEhh"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1C9CczTEnE",
+    "date": "2026-12-05",
+    "title": "【TWS 崔英宰】清唱了初雪和十二月的奇迹❄️ （原唱：EXO）“很喜欢十二月的奇迹…",
+    "summary": "B站 UP 主「Nana_ichi」上传成员直播录屏：【TWS 崔英宰】清唱了初雪和十二月的奇迹❄️ （原唱：EXO）“很喜欢十二月的奇迹这首歌~”",
+    "members": [
+      "group"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · Nana_ichi",
+        "url": "https://www.bilibili.com/video/BV1C9CczTEnE"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1Y7k8zhEZF",
+    "date": "2026-12-05",
+    "title": "迷人的舞台王者张艺兴",
+    "summary": "B站 UP 主「Happylaylay」上传舞台视频：迷人的舞台王者张艺兴",
+    "members": [
+      "lay"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · Happylaylay",
+        "url": "https://www.bilibili.com/video/BV1Y7k8zhEZF"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1igCwzxEEA",
+    "date": "2026-12-05",
+    "title": "【竖版直拍】EXO-KASE 吴世勋 - Waking Up The City 26…",
+    "summary": "B站 UP 主「Kpop大直拍」上传舞台视频：【竖版直拍】EXO-KASE 吴世勋 - Waking Up The City 261205 @ 音乐中心",
+    "members": [
+      "sehun"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · Kpop大直拍",
+        "url": "https://www.bilibili.com/video/BV1igCwzxEEA"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1ogCwzxE5W",
+    "date": "2026-12-05",
+    "title": "【竖版直拍】EXO-KASE 金钟仁 - Waking Up The City 26…",
+    "summary": "B站 UP 主「Kpop大直拍」上传舞台视频：【竖版直拍】EXO-KASE 金钟仁 - Waking Up The City 261205 @ 音乐中心",
+    "members": [
+      "kai"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · Kpop大直拍",
+        "url": "https://www.bilibili.com/video/BV1ogCwzxE5W"
+      }
+    ]
+  },
+  {
+    "id": "yt-1prCRgzdzwo",
+    "date": "2026-12-05",
+    "title": "want ya #EXO_KASE #EXO #weareoneEXO #Wakin…",
+    "summary": "EXO 官方油管更新视频：want ya #EXO_KASE #EXO #weareoneEXO #WakingUpTheCity #EXO_KASE_WakingUpTheCity",
+    "members": [
+      "group"
+    ],
+    "verification": "official",
+    "channel": "YouTube",
+    "sources": [
+      {
+        "name": "EXO 官方油管",
+        "url": "https://www.youtube.com/watch?v=1prCRgzdzwo"
+      }
+    ]
+  },
+  {
+    "id": "yt-8keNl-p6MzI",
+    "date": "2026-12-05",
+    "title": "실수했당ㅋㅋ #EXO_KASE #EXO #weareoneEXO #Waking…",
+    "summary": "EXO 官方油管更新视频：실수했당ㅋㅋ #EXO_KASE #EXO #weareoneEXO #WakingUpTheCity #EXO_KASE_WakingUpTheCity",
+    "members": [
+      "group"
+    ],
+    "verification": "official",
+    "channel": "YouTube",
+    "sources": [
+      {
+        "name": "EXO 官方油管",
+        "url": "https://www.youtube.com/watch?v=8keNl-p6MzI"
+      }
+    ]
+  },
+  {
     "id": "bili-BV15qkhzqEHo",
     "date": "2026-12-05",
     "title": "今天依然帅炸了！EXO小分队金钟仁&amp;吴世勋《WakingUpTheCity》…",
@@ -6758,6 +7100,40 @@
     "category": "stage",
     "images": [
       "img/members/chen.webp"
+    ]
+  },
+  {
+    "id": "bili-BV1XyHG6jEwT",
+    "date": "2026-10-25",
+    "title": "【都暻秀DAYOFF澳门】看应援视频 261018",
+    "summary": "B站 UP 主「点三口土寸」上传成员直播录屏：【都暻秀DAYOFF澳门】看应援视频 261018",
+    "members": [
+      "do"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 点三口土寸",
+        "url": "https://www.bilibili.com/video/BV1XyHG6jEwT"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1kPHV6YEQx",
+    "date": "2026-10-25",
+    "title": "【都暻秀DAYOFF澳门】粉丝大合唱 Rose 261018",
+    "summary": "B站 UP 主「点三口土寸」上传成员直播录屏：【都暻秀DAYOFF澳门】粉丝大合唱 Rose 261018",
+    "members": [
+      "do"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 点三口土寸",
+        "url": "https://www.bilibili.com/video/BV1kPHV6YEQx"
+      }
     ]
   },
   {
