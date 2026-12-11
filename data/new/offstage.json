@@ -1,5 +1,35 @@
 [
   {
+    "id": "os-wb-5374984593870512",
+    "date": "2026-12-11",
+    "publishedAt": "2026-12-11T17:00:52+08:00",
+    "kind": "video",
+    "isCha": false,
+    "platform": "微博",
+    "badge": "官号短片",
+    "members": [
+      "kai",
+      "sehun"
+    ],
+    "author": "@weareoneEXO",
+    "collab": "",
+    "song": "《Cream》",
+    "duration": "0:20",
+    "title": "EXO-KASE《Cream》Track Video QQ音乐：EXO-KA",
+    "captionOrig": "EXO-KASE《Cream》Track Video\n\nQQ音乐：EXO-KASE《Cream》Track Video\n\n#EXO_KASE#\nEXO #weareoneEXO#\n#WakingUpTheCity# #EXO_KASE_WakingUpTheCity#\n#Crea",
+    "captionZh": "EXO-KASE《Cream》Track Video QQ音乐：EXO-KASE《Cream》Track Video EXO",
+    "cover": "img/offstage/os-wb-5374984593870512-1.jpg",
+    "images": [
+      "img/offstage/os-wb-5374984593870512-1.jpg"
+    ],
+    "primaryUrl": "https://m.weibo.cn/detail/5374984593870512",
+    "primaryLabel": "观看原片 ↗",
+    "secondaryUrl": "",
+    "secondaryLabel": "",
+    "mirrorUrl": "",
+    "mirrorLabel": ""
+  },
+  {
     "id": "os-wb-5374370275134792",
     "date": "2026-12-10",
     "publishedAt": "2026-12-10T00:19:47+08:00",
@@ -327,95 +357,6 @@
     "mirrorLabel": ""
   },
   {
-    "id": "os-yt-kHUhd7QBk2g",
-    "date": "2026-12-04",
-    "publishedAt": "2026-12-04T21:37:40+08:00",
-    "kind": "video",
-    "isCha": true,
-    "platform": "YouTube",
-    "badge": "YT Shorts",
-    "members": [
-      "kai",
-      "sehun"
-    ],
-    "author": "@weareoneEXO",
-    "collab": "",
-    "song": "",
-    "duration": "0:25",
-    "title": "내려가볼게 #EXO_KASE #EXO #weareoneEXO #WakingUpTheCi",
-    "captionOrig": "내려가볼게 #EXO_KASE #EXO #weareoneEXO #WakingUpTheCity #EXO_KASE_WakingUpTheCity",
-    "captionZh": "EXO 官方油管 近 7 天更新：내려가볼게 #EXO_KASE #EXO #weareoneEXO #WakingUpTheCity #EXO_KASE_WakingUpTheCity",
-    "cover": "img/offstage/os-yt-kHUhd7QBk2g-1.jpg",
-    "images": [
-      "img/offstage/os-yt-kHUhd7QBk2g-1.jpg"
-    ],
-    "primaryUrl": "https://www.youtube.com/shorts/kHUhd7QBk2g",
-    "primaryLabel": "前往 YouTube 原片 ↗",
-    "secondaryUrl": "",
-    "secondaryLabel": "",
-    "mirrorUrl": "https://search.bilibili.com/all?keyword=%EB%82%B4%EB%A0%A4%EA%B0%80%EB%B3%BC%EA%B2%8C%20%23EXO_KASE%20%23EXO%20%23weareo",
-    "mirrorLabel": "国内 B站搜原片 ↗"
-  },
-  {
-    "id": "os-yt-HIkOzjZfxMg",
-    "date": "2026-12-04",
-    "publishedAt": "2026-12-04T21:33:02+08:00",
-    "kind": "video",
-    "isCha": true,
-    "platform": "YouTube",
-    "badge": "YT Shorts",
-    "members": [
-      "kai",
-      "sehun"
-    ],
-    "author": "@weareoneEXO",
-    "collab": "",
-    "song": "",
-    "duration": "0:25",
-    "title": "우리 어때 #EXO_KASE #EXO #weareoneEXO #WakingUpTheCi",
-    "captionOrig": "우리 어때 #EXO_KASE #EXO #weareoneEXO #WakingUpTheCity #EXO_KASE_WakingUpTheCity",
-    "captionZh": "EXO 官方油管 近 7 天更新：우리 어때 #EXO_KASE #EXO #weareoneEXO #WakingUpTheCity #EXO_KASE_WakingUpTheCity",
-    "cover": "img/offstage/os-yt-HIkOzjZfxMg-1.jpg",
-    "images": [
-      "img/offstage/os-yt-HIkOzjZfxMg-1.jpg"
-    ],
-    "primaryUrl": "https://www.youtube.com/shorts/HIkOzjZfxMg",
-    "primaryLabel": "前往 YouTube 原片 ↗",
-    "secondaryUrl": "",
-    "secondaryLabel": "",
-    "mirrorUrl": "https://search.bilibili.com/all?keyword=%EC%9A%B0%EB%A6%AC%20%EC%96%B4%EB%95%8C%20%23EXO_KASE%20%23EXO%20%23weareo",
-    "mirrorLabel": "国内 B站搜原片 ↗"
-  },
-  {
-    "id": "os-yt-sawOKGR3qPg",
-    "date": "2026-12-04",
-    "publishedAt": "2026-12-04T21:00:12+08:00",
-    "kind": "video",
-    "isCha": false,
-    "platform": "YouTube",
-    "badge": "YouTube",
-    "members": [
-      "group"
-    ],
-    "author": "@weareoneEXO",
-    "collab": "",
-    "song": "",
-    "duration": "Shorts",
-    "title": "EXO PLANET #6 - EXhOrizon [dot] - Recap Video",
-    "captionOrig": "EXO PLANET #6 - EXhOrizon [dot] - Recap Video",
-    "captionZh": "EXO 官方油管 近 7 天更新：EXO PLANET #6 - EXhOrizon [dot] - Recap Video",
-    "cover": "img/offstage/os-yt-sawOKGR3qPg-1.jpg",
-    "images": [
-      "img/offstage/os-yt-sawOKGR3qPg-1.jpg"
-    ],
-    "primaryUrl": "https://www.youtube.com/watch?v=sawOKGR3qPg",
-    "primaryLabel": "前往 YouTube 原片 ↗",
-    "secondaryUrl": "",
-    "secondaryLabel": "",
-    "mirrorUrl": "https://search.bilibili.com/all?keyword=EXO%20PLANET%20%236%20-%20EXhOrizon%20%5Bd",
-    "mirrorLabel": "国内 B站搜原片 ↗"
-  },
-  {
     "id": "os-yt--uD9JLNqb78",
     "date": "2026-12-04",
     "publishedAt": "2026-12-04T12:00:37+08:00",
@@ -442,66 +383,6 @@
     "secondaryUrl": "",
     "secondaryLabel": "",
     "mirrorUrl": "https://search.bilibili.com/all?keyword=%F0%9D%90%8E%F0%9D%90%A7%20%F0%9D%90%8C%F0%9D%90%B2%20%F0%9D%90%96%F0%9D%90%9A%F0%9D%90%B2%20%F0%9D%90%AD%F0%9D%90%A8%20%F0%9D%90%98%F0%9D%90%A8%F0%9D%90%AE",
-    "mirrorLabel": "国内 B站搜原片 ↗"
-  },
-  {
-    "id": "os-yt-XXqqEC31wb0",
-    "date": "2026-12-04",
-    "publishedAt": "2026-12-04T10:57:01+08:00",
-    "kind": "video",
-    "isCha": true,
-    "platform": "YouTube",
-    "badge": "YT Shorts",
-    "members": [
-      "kai",
-      "sehun"
-    ],
-    "author": "@weareoneEXO",
-    "collab": "",
-    "song": "",
-    "duration": "0:25",
-    "title": "low low low #EXO_KASE #EXO #weareoneEXO #WakingU",
-    "captionOrig": "low low low #EXO_KASE #EXO #weareoneEXO #WakingUpTheCity #EXO_KASE_WakingUpTheCity",
-    "captionZh": "EXO 官方油管 近 7 天更新：low low low #EXO_KASE #EXO #weareoneEXO #WakingUpTheCity #EXO_KASE_WakingUpTheCity",
-    "cover": "img/offstage/os-yt-XXqqEC31wb0-1.jpg",
-    "images": [
-      "img/offstage/os-yt-XXqqEC31wb0-1.jpg"
-    ],
-    "primaryUrl": "https://www.youtube.com/shorts/XXqqEC31wb0",
-    "primaryLabel": "前往 YouTube 原片 ↗",
-    "secondaryUrl": "",
-    "secondaryLabel": "",
-    "mirrorUrl": "https://search.bilibili.com/all?keyword=low%20low%20low%20%23EXO_KASE%20%23EXO%20%23",
-    "mirrorLabel": "国内 B站搜原片 ↗"
-  },
-  {
-    "id": "os-yt-jBmpCLcFp9w",
-    "date": "2026-12-04",
-    "publishedAt": "2026-12-04T10:54:03+08:00",
-    "kind": "video",
-    "isCha": true,
-    "platform": "YouTube",
-    "badge": "YT Shorts",
-    "members": [
-      "kai",
-      "sehun"
-    ],
-    "author": "@weareoneEXO",
-    "collab": "",
-    "song": "",
-    "duration": "0:25",
-    "title": "⬇️⬇️ #EXO_KASE #EXO #weareoneEXO #WakingUpTheCit",
-    "captionOrig": "⬇️⬇️ #EXO_KASE #EXO #weareoneEXO #WakingUpTheCity #EXO_KASE_WakingUpTheCity",
-    "captionZh": "EXO 官方油管 近 7 天更新：⬇️⬇️ #EXO_KASE #EXO #weareoneEXO #WakingUpTheCity #EXO_KASE_WakingUpTheCity",
-    "cover": "img/offstage/os-yt-jBmpCLcFp9w-1.jpg",
-    "images": [
-      "img/offstage/os-yt-jBmpCLcFp9w-1.jpg"
-    ],
-    "primaryUrl": "https://www.youtube.com/shorts/jBmpCLcFp9w",
-    "primaryLabel": "前往 YouTube 原片 ↗",
-    "secondaryUrl": "",
-    "secondaryLabel": "",
-    "mirrorUrl": "https://search.bilibili.com/all?keyword=%E2%AC%87%EF%B8%8F%E2%AC%87%EF%B8%8F%20%23EXO_KASE%20%23EXO%20%23weareon",
     "mirrorLabel": "国内 B站搜原片 ↗"
   },
   {
