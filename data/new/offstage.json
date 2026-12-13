@@ -209,66 +209,6 @@
     "mirrorLabel": "国内 B站搜原片 ↗"
   },
   {
-    "id": "os-yt-8keNl-p6MzI",
-    "date": "2026-12-05",
-    "publishedAt": "2026-12-05T22:05:35+08:00",
-    "kind": "video",
-    "isCha": true,
-    "platform": "YouTube",
-    "badge": "YT Shorts",
-    "members": [
-      "kai",
-      "sehun"
-    ],
-    "author": "@weareoneEXO",
-    "collab": "",
-    "song": "",
-    "duration": "0:25",
-    "title": "실수했당ㅋㅋ #EXO_KASE #EXO #weareoneEXO #WakingUpTheC",
-    "captionOrig": "실수했당ㅋㅋ #EXO_KASE #EXO #weareoneEXO #WakingUpTheCity #EXO_KASE_WakingUpTheCity",
-    "captionZh": "EXO 官方油管 近 7 天更新：실수했당ㅋㅋ #EXO_KASE #EXO #weareoneEXO #WakingUpTheCity #EXO_KASE_WakingUpTheCity",
-    "cover": "img/offstage/os-yt-8keNl-p6MzI-1.jpg",
-    "images": [
-      "img/offstage/os-yt-8keNl-p6MzI-1.jpg"
-    ],
-    "primaryUrl": "https://www.youtube.com/shorts/8keNl-p6MzI",
-    "primaryLabel": "前往 YouTube 原片 ↗",
-    "secondaryUrl": "",
-    "secondaryLabel": "",
-    "mirrorUrl": "https://search.bilibili.com/all?keyword=%EC%8B%A4%EC%88%98%ED%96%88%EB%8B%B9%E3%85%8B%E3%85%8B%20%23EXO_KASE%20%23EXO%20%23weare",
-    "mirrorLabel": "国内 B站搜原片 ↗"
-  },
-  {
-    "id": "os-yt-1prCRgzdzwo",
-    "date": "2026-12-05",
-    "publishedAt": "2026-12-05T21:37:14+08:00",
-    "kind": "video",
-    "isCha": true,
-    "platform": "YouTube",
-    "badge": "YT Shorts",
-    "members": [
-      "kai",
-      "sehun"
-    ],
-    "author": "@weareoneEXO",
-    "collab": "",
-    "song": "",
-    "duration": "0:25",
-    "title": "want ya #EXO_KASE #EXO #weareoneEXO #WakingUpThe",
-    "captionOrig": "want ya #EXO_KASE #EXO #weareoneEXO #WakingUpTheCity #EXO_KASE_WakingUpTheCity",
-    "captionZh": "EXO 官方油管 近 7 天更新：want ya #EXO_KASE #EXO #weareoneEXO #WakingUpTheCity #EXO_KASE_WakingUpTheCity",
-    "cover": "img/offstage/os-yt-1prCRgzdzwo-1.jpg",
-    "images": [
-      "img/offstage/os-yt-1prCRgzdzwo-1.jpg"
-    ],
-    "primaryUrl": "https://www.youtube.com/shorts/1prCRgzdzwo",
-    "primaryLabel": "前往 YouTube 原片 ↗",
-    "secondaryUrl": "",
-    "secondaryLabel": "",
-    "mirrorUrl": "https://search.bilibili.com/all?keyword=want%20ya%20%23EXO_KASE%20%23EXO%20%23wear",
-    "mirrorLabel": "国内 B站搜原片 ↗"
-  },
-  {
     "id": "os-yt--uD9JLNqb78",
     "date": "2026-12-04",
     "publishedAt": "2026-12-04T12:00:37+08:00",
