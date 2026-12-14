@@ -180,36 +180,6 @@
     "mirrorLabel": "国内 B站搜原片 ↗"
   },
   {
-    "id": "os-yt-L5Go4AlPqy0",
-    "date": "2026-12-07",
-    "publishedAt": "2026-12-07T12:01:27+08:00",
-    "kind": "video",
-    "isCha": true,
-    "platform": "YouTube",
-    "badge": "YT Shorts",
-    "members": [
-      "kai",
-      "sehun"
-    ],
-    "author": "@weareoneEXO",
-    "collab": "",
-    "song": "",
-    "duration": "0:25",
-    "title": "하지하지하지마 #EXO_KASE #EXO #weareoneEXO #WakingUpThe",
-    "captionOrig": "하지하지하지마 #EXO_KASE #EXO #weareoneEXO #WakingUpTheCity #EXO_KASE_WakingUpTheCity",
-    "captionZh": "EXO 官方油管 近 7 天更新：하지하지하지마 #EXO_KASE #EXO #weareoneEXO #WakingUpTheCity #EXO_KASE_WakingUpTheCity",
-    "cover": "img/offstage/os-yt-L5Go4AlPqy0-1.jpg",
-    "images": [
-      "img/offstage/os-yt-L5Go4AlPqy0-1.jpg"
-    ],
-    "primaryUrl": "https://www.youtube.com/shorts/L5Go4AlPqy0",
-    "primaryLabel": "前往 YouTube 原片 ↗",
-    "secondaryUrl": "",
-    "secondaryLabel": "",
-    "mirrorUrl": "https://search.bilibili.com/all?keyword=%ED%95%98%EC%A7%80%ED%95%98%EC%A7%80%ED%95%98%EC%A7%80%EB%A7%88%20%23EXO_KASE%20%23EXO%20%23wear",
-    "mirrorLabel": "国内 B站搜原片 ↗"
-  },
-  {
     "id": "os-yt--uD9JLNqb78",
     "date": "2026-12-04",
     "publishedAt": "2026-12-04T12:00:37+08:00",
