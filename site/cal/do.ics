@@ -8,26 +8,8 @@ X-WR-TIMEZONE:Asia/Seoul
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:ev-006@exolneverland.com
-DTSTAMP:20261220T230145Z
-SUMMARY:都暻秀 DAY OFF 马尼拉站 开票
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-DESCRIPTION:马尼拉站（2027-01-23）门票于 11/20（周五）经 Tick
- etNet 线上及售票点发售。开票时刻两处说法不一：主办 W
- ilbros Live 的帖文为 12:00，GMA Entertainment 报道为 14:00（均
- 为菲律宾时间），购票前请以 TicketNet 页面为准。票价：
- VIP Seated ₱16\,800、LB Premium ₱13\,800、LB Regular ₱10\,600、UB
-  Premium ₱8\,400、UB Regular ₱4\,200、GA ₱3\,200。\n核验：媒
- 体\nhttps://www.gmanetwork.com/news/lifestyle/hobbiesandactivities/100863
- 8/doh-kyungsoo-in-manila-ticket-prices-fan-benefits-for-day-off-concert-in
- -january/story/
-LOCATION:Smart Araneta Coliseum\, 马尼拉
-URL:https://www.exolneverland.com/member.html?id=do
-END:VEVENT
-BEGIN:VEVENT
 UID:ev-008@exolneverland.com
-DTSTAMP:20261220T230145Z
+DTSTAMP:20261221T034305Z
 SUMMARY:都暻秀 DAY OFF 巡演 雅加达站
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261123
@@ -40,7 +22,7 @@ URL:https://www.exolneverland.com/member.html?id=do
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-013@exolneverland.com
-DTSTAMP:20261220T230145Z
+DTSTAMP:20261221T034305Z
 SUMMARY:都暻秀 DAY OFF 巡演 高雄站
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261221
@@ -54,7 +36,7 @@ URL:https://www.exolneverland.com/member.html?id=do
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-015@exolneverland.com
-DTSTAMP:20261220T230145Z
+DTSTAMP:20261221T034305Z
 SUMMARY:都暻秀 DAY OFF 巡演 新加坡站
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
@@ -68,7 +50,7 @@ URL:https://www.exolneverland.com/member.html?id=do
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-016@exolneverland.com
-DTSTAMP:20261220T230145Z
+DTSTAMP:20261221T034305Z
 SUMMARY:都暻秀 DAY OFF 巡演 香港站
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
@@ -81,7 +63,7 @@ URL:https://www.exolneverland.com/member.html?id=do
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-017@exolneverland.com
-DTSTAMP:20261220T230145Z
+DTSTAMP:20261221T034305Z
 SUMMARY:都暻秀 DAY OFF 巡演 马尼拉站
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
@@ -95,7 +77,7 @@ URL:https://www.exolneverland.com/member.html?id=do
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-018@exolneverland.com
-DTSTAMP:20261220T230145Z
+DTSTAMP:20261221T034305Z
 SUMMARY:都暻秀 DAY OFF 巡演 东京站
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
@@ -108,7 +90,7 @@ URL:https://www.exolneverland.com/member.html?id=do
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-019@exolneverland.com
-DTSTAMP:20261220T230145Z
+DTSTAMP:20261221T034305Z
 SUMMARY:都暻秀 DAY OFF 巡演 台北站
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270315
@@ -120,7 +102,7 @@ URL:https://www.exolneverland.com/member.html?id=do
 END:VEVENT
 BEGIN:VEVENT
 UID:birthday-do@exolneverland.com
-DTSTAMP:20261220T230145Z
+DTSTAMP:20261221T034305Z
 DTSTART;VALUE=DATE:19930112
 DTEND;VALUE=DATE:19930113
 RRULE:FREQ=YEARLY
