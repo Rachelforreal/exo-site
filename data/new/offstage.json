@@ -297,36 +297,6 @@
     "mirrorLabel": "国内 B站搜原片 ↗"
   },
   {
-    "id": "os-yt-6A6OegUrs-I",
-    "date": "2026-12-14",
-    "publishedAt": "2026-12-14T17:00:19+08:00",
-    "kind": "video",
-    "isCha": false,
-    "platform": "YouTube",
-    "badge": "YouTube",
-    "members": [
-      "kai",
-      "sehun"
-    ],
-    "author": "@weareoneEXO",
-    "collab": "",
-    "song": "Cream",
-    "duration": "Shorts",
-    "title": "EXO-KASE 엑소-카이세훈 'Cream' Dance Practice",
-    "captionOrig": "EXO-KASE 엑소-카이세훈 'Cream' Dance Practice",
-    "captionZh": "EXO 官方油管 近 7 天更新：EXO-KASE 엑소-카이세훈 'Cream' Dance Practice",
-    "cover": "img/offstage/os-yt-6A6OegUrs-I-1.jpg",
-    "images": [
-      "img/offstage/os-yt-6A6OegUrs-I-1.jpg"
-    ],
-    "primaryUrl": "https://www.youtube.com/watch?v=6A6OegUrs-I",
-    "primaryLabel": "前往 YouTube 原片 ↗",
-    "secondaryUrl": "",
-    "secondaryLabel": "",
-    "mirrorUrl": "https://search.bilibili.com/all?keyword=EXO-KASE%20%EC%97%91%EC%86%8C-%EC%B9%B4%EC%9D%B4%EC%84%B8%ED%9B%88%20'Cream'%20Dan",
-    "mirrorLabel": "国内 B站搜原片 ↗"
-  },
-  {
     "id": "os-yt-N06iYEyMoL8",
     "date": "2026-12-09",
     "publishedAt": "2026-12-09T17:30:38+08:00",
