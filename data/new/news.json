@@ -1,5 +1,56 @@
 [
   {
+    "id": "bili-BV18aSszwERB",
+    "date": "2026-12-24",
+    "title": "【4K】Off The Wall - EXO-CBX  高清舞台",
+    "summary": "B站 UP 主「鉴月Moonlight」上传舞台视频：【4K】Off The Wall - EXO-CBX  高清舞台",
+    "members": [
+      "group"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 鉴月Moonlight",
+        "url": "https://www.bilibili.com/video/BV18aSszwERB"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV19PUQz3EQt",
+    "date": "2026-12-23",
+    "title": "太搞笑了，EXO直播伯贤部分",
+    "summary": "B站 UP 主「雪米团Snow」上传成员直播录屏：太搞笑了，EXO直播伯贤部分",
+    "members": [
+      "baekhyun"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 雪米团Snow",
+        "url": "https://www.bilibili.com/video/BV19PUQz3EQt"
+      }
+    ]
+  },
+  {
+    "id": "bili-BV1YBU1z9ETp",
+    "date": "2026-12-23",
+    "title": "【歌曲纯享】EXO作品专场21分钟无缝衔接",
+    "summary": "B站 UP 主「DJRicco」上传舞台视频：【歌曲纯享】EXO作品专场21分钟无缝衔接",
+    "members": [
+      "group"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · DJRicco",
+        "url": "https://www.bilibili.com/video/BV1YBU1z9ETp"
+      }
+    ]
+  },
+  {
     "id": "bili-BV1TCUXzeEbX",
     "date": "2026-12-23",
     "title": "【难听大翻车？内娱演员演唱会舞台直拍】张凌赫薛之谦张予曦侯明昊章若楠檀健次张艺兴王源…",
@@ -9146,6 +9197,23 @@
     "category": "stage",
     "images": [
       "img/group/reverxe-1.webp"
+    ]
+  },
+  {
+    "id": "bili-BV1SxWH6MEYB",
+    "date": "2026-11-08",
+    "title": "20261107丨EXO PLNET#6 in SEOUL安可day2《Crown》开场",
+    "summary": "B站 UP 主「白い鬼げ」上传成员直播录屏：20261107丨EXO PLNET#6 in SEOUL安可day2《Crown》开场",
+    "members": [
+      "do"
+    ],
+    "verification": "media",
+    "channel": "Bilibili",
+    "sources": [
+      {
+        "name": "B站 · 白い鬼げ",
+        "url": "https://www.bilibili.com/video/BV1SxWH6MEYB"
+      }
     ]
   },
   {
