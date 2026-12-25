@@ -1,5 +1,63 @@
 [
   {
+    "id": "os-yt-0-21eqfwKiQ",
+    "date": "2026-12-25",
+    "publishedAt": "2026-12-25T18:00:14+08:00",
+    "kind": "video",
+    "isCha": true,
+    "platform": "YouTube",
+    "badge": "YT Shorts",
+    "members": [
+      "lay"
+    ],
+    "author": "@LAY",
+    "collab": "",
+    "song": "",
+    "duration": "0:25",
+    "title": "Don't forget to eat well, guys！",
+    "captionOrig": "Don't forget to eat well, guys！",
+    "captionZh": "LAY 油管 近 7 天更新：Don't forget to eat well, guys！",
+    "cover": "img/offstage/os-yt-0-21eqfwKiQ-1.jpg",
+    "images": [
+      "img/offstage/os-yt-0-21eqfwKiQ-1.jpg"
+    ],
+    "primaryUrl": "https://www.youtube.com/shorts/0-21eqfwKiQ",
+    "primaryLabel": "前往 YouTube 原片 ↗",
+    "secondaryUrl": "",
+    "secondaryLabel": "",
+    "mirrorUrl": "https://search.bilibili.com/all?keyword=Don't%20forget%20to%20eat%20well%2C%20gu",
+    "mirrorLabel": "国内 B站搜原片 ↗"
+  },
+  {
+    "id": "os-yt-epimG-BufS4",
+    "date": "2026-12-25",
+    "publishedAt": "2026-12-25T11:00:08+08:00",
+    "kind": "video",
+    "isCha": true,
+    "platform": "YouTube",
+    "badge": "YT Shorts",
+    "members": [
+      "xiumin"
+    ],
+    "author": "@XIUMIN",
+    "collab": "",
+    "song": "",
+    "duration": "0:25",
+    "title": "⁺₊ ✩ All I Want for Christmas Is You ✩ ₊⁺",
+    "captionOrig": "⁺₊ ✩ All I Want for Christmas Is You ✩ ₊⁺",
+    "captionZh": "XIUMIN 油管 近 7 天更新：⁺₊ ✩ All I Want for Christmas Is You ✩ ₊⁺",
+    "cover": "img/offstage/os-yt-epimG-BufS4-1.jpg",
+    "images": [
+      "img/offstage/os-yt-epimG-BufS4-1.jpg"
+    ],
+    "primaryUrl": "https://www.youtube.com/shorts/epimG-BufS4",
+    "primaryLabel": "前往 YouTube 原片 ↗",
+    "secondaryUrl": "",
+    "secondaryLabel": "",
+    "mirrorUrl": "https://search.bilibili.com/all?keyword=%E2%81%BA%E2%82%8A%20%E2%9C%A9%20All%20I%20Want%20for%20Christma",
+    "mirrorLabel": "国内 B站搜原片 ↗"
+  },
+  {
     "id": "os-wb-5379727701314997",
     "date": "2026-12-24",
     "publishedAt": "2026-12-24T19:08:17+08:00",
@@ -25,8 +83,37 @@
     "primaryLabel": "观看原片 ↗",
     "secondaryUrl": "",
     "secondaryLabel": "",
-    "mirrorUrl": "",
-    "mirrorLabel": ""
+    "mirrorUrl": "https://search.bilibili.com/all?keyword=EXO%20%EC%97%91%EC%86%8C%20'Suffocate'%20Stage%20Vid",
+    "mirrorLabel": "国内 B站搜原片 ↗"
+  },
+  {
+    "id": "os-yt-gsUF7YZp0dg",
+    "date": "2026-12-24",
+    "publishedAt": "2026-12-24T17:30:36+08:00",
+    "kind": "video",
+    "isCha": true,
+    "platform": "YouTube",
+    "badge": "YT Shorts",
+    "members": [
+      "chanyeol"
+    ],
+    "author": "@CHANYEOL",
+    "collab": "",
+    "song": "",
+    "duration": "0:25",
+    "title": "EXO가 안대끼고 춤을 춘다면?",
+    "captionOrig": "EXO가 안대끼고 춤을 춘다면?",
+    "captionZh": "CH CHANYEOL 油管 近 7 天更新：EXO가 안대끼고 춤을 춘다면?",
+    "cover": "img/offstage/os-yt-gsUF7YZp0dg-1.jpg",
+    "images": [
+      "img/offstage/os-yt-gsUF7YZp0dg-1.jpg"
+    ],
+    "primaryUrl": "https://www.youtube.com/shorts/gsUF7YZp0dg",
+    "primaryLabel": "前往 YouTube 原片 ↗",
+    "secondaryUrl": "",
+    "secondaryLabel": "",
+    "mirrorUrl": "https://search.bilibili.com/all?keyword=EXO%EA%B0%80%20%EC%95%88%EB%8C%80%EB%81%BC%EA%B3%A0%20%EC%B6%A4%EC%9D%84%20%EC%B6%98%EB%8B%A4%EB%A9%B4%3F",
+    "mirrorLabel": "国内 B站搜原片 ↗"
   },
   {
     "id": "os-wb-5379622256772893",
@@ -1029,36 +1116,6 @@
       "img/offstage/os-wb-5377688766513588-1.jpg"
     ],
     "primaryUrl": "https://m.weibo.cn/detail/5377688766513588",
-    "primaryLabel": "查看原帖大图 ↗",
-    "secondaryUrl": "",
-    "secondaryLabel": "",
-    "mirrorUrl": "",
-    "mirrorLabel": ""
-  },
-  {
-    "id": "os-wb-5377491562662022",
-    "date": "2026-12-18",
-    "publishedAt": "2026-12-18T15:02:40+08:00",
-    "kind": "photo",
-    "isCha": false,
-    "platform": "微博",
-    "badge": "多图随拍",
-    "members": [
-      "lay"
-    ],
-    "author": "@张艺兴工作室",
-    "collab": "",
-    "song": "《斗战胜佛》",
-    "duration": "",
-    "title": "2026的好多快乐，都藏在和贝壳r一起唱响的旋律、一起奔赴的现场里！ 恭喜 ",
-    "captionOrig": "2026的好多快乐，都藏在和贝壳r一起唱响的旋律、一起奔赴的现场里！\n恭喜 《斗战胜佛》成为#微博2026十大推荐歌曲#，《张艺兴澳门限定演唱会》成为#微博2026十大推荐演出#。2027年，我们一起见证更多好作品诞生吧！#微博音乐大赏##微博演出大赏#",
-    "captionZh": "2026的好多快乐，都藏在和贝壳r一起唱响的旋律、一起奔赴的现场里！ 恭喜 《斗战胜佛》成为 ，《张艺兴澳门限定演唱会》成为 。2027年，我们一起见证更多好作品诞生吧！",
-    "cover": "img/offstage/os-wb-5377491562662022-1.jpg",
-    "images": [
-      "img/offstage/os-wb-5377491562662022-1.jpg",
-      "img/offstage/os-wb-5377491562662022-2.jpg"
-    ],
-    "primaryUrl": "https://m.weibo.cn/detail/5377491562662022",
     "primaryLabel": "查看原帖大图 ↗",
     "secondaryUrl": "",
     "secondaryLabel": "",
