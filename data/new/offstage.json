@@ -819,35 +819,5 @@
     "secondaryLabel": "",
     "mirrorUrl": "https://search.bilibili.com/all?keyword=EXO-KASE%20%EC%97%91%EC%86%8C-%EC%B9%B4%EC%9D%B4%EC%84%B8%ED%9B%88%20'Waking%20Up%20",
     "mirrorLabel": "国内 B站搜原片 ↗"
-  },
-  {
-    "id": "os-wb-5378609925589559",
-    "date": "2026-12-21",
-    "publishedAt": "2026-12-21T17:06:39+08:00",
-    "kind": "photo",
-    "isCha": false,
-    "platform": "微博",
-    "badge": "多图随拍",
-    "members": [
-      "suho"
-    ],
-    "author": "@weareoneEXO",
-    "collab": "",
-    "song": "",
-    "duration": "",
-    "title": "2026 K-POP CHRONICLE LIVE SUHO FAN-CON",
-    "captionOrig": "2026 K-POP CHRONICLE LIVE SUHO FAN-CON in #SAOPAULO#\n\n#SUHO#金俊勉EXO#weareoneEXO##SUHO_FANCON_TOUR##KPOPCHRONICLELIVE#",
-    "captionZh": "2026 K-POP CHRONICLE LIVE SUHO FAN-CON in 金俊勉EXO",
-    "cover": "img/offstage/os-wb-5378609925589559-1.jpg",
-    "images": [
-      "img/offstage/os-wb-5378609925589559-1.jpg",
-      "img/offstage/os-wb-5378609925589559-2.jpg"
-    ],
-    "primaryUrl": "https://m.weibo.cn/detail/5378609925589559",
-    "primaryLabel": "查看原帖大图 ↗",
-    "secondaryUrl": "",
-    "secondaryLabel": "",
-    "mirrorUrl": "",
-    "mirrorLabel": ""
   }
 ]
