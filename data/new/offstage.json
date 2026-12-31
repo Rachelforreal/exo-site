@@ -60,6 +60,64 @@
     "mirrorLabel": ""
   },
   {
+    "id": "os-yt-FOf7DaFDsx8",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T21:00:52+08:00",
+    "kind": "video",
+    "isCha": true,
+    "platform": "YouTube",
+    "badge": "YT Shorts",
+    "members": [
+      "chanyeol"
+    ],
+    "author": "@weareoneEXO",
+    "collab": "",
+    "song": "",
+    "duration": "0:25",
+    "title": "아 소원 너무 많이 빌었다!💛 | 2026 CHANYEOL B-day PARTY [B",
+    "captionOrig": "아 소원 너무 많이 빌었다!💛 | 2026 CHANYEOL B-day PARTY [B-side] Behind",
+    "captionZh": "EXO 官方油管 近 7 天更新：아 소원 너무 많이 빌었다!💛 | 2026 CHANYEOL B-day PARTY [B-side] Behind",
+    "cover": "img/offstage/os-yt-FOf7DaFDsx8-1.jpg",
+    "images": [
+      "img/offstage/os-yt-FOf7DaFDsx8-1.jpg"
+    ],
+    "primaryUrl": "https://www.youtube.com/watch?v=FOf7DaFDsx8",
+    "primaryLabel": "前往 YouTube 原片 ↗",
+    "secondaryUrl": "",
+    "secondaryLabel": "",
+    "mirrorUrl": "https://search.bilibili.com/all?keyword=%EC%95%84%20%EC%86%8C%EC%9B%90%20%EB%84%88%EB%AC%B4%20%EB%A7%8E%EC%9D%B4%20%EB%B9%8C%EC%97%88%EB%8B%A4!%F0%9F%92%9B%20%7C%202026%20CHA",
+    "mirrorLabel": "国内 B站搜原片 ↗"
+  },
+  {
+    "id": "os-yt-98OU0nHTNsQ",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T17:30:22+08:00",
+    "kind": "video",
+    "isCha": false,
+    "platform": "YouTube",
+    "badge": "YouTube",
+    "members": [
+      "chanyeol"
+    ],
+    "author": "@CHANYEOL",
+    "collab": "",
+    "song": "",
+    "duration": "Shorts",
+    "title": "동아리장 권한으로 공개합니다｜찬겜동 미공개분 (라이즈·몬스타엑스·킥플립·비비지)",
+    "captionOrig": "동아리장 권한으로 공개합니다｜찬겜동 미공개분 (라이즈·몬스타엑스·킥플립·비비지)",
+    "captionZh": "CH CHANYEOL 油管 近 7 天更新：동아리장 권한으로 공개합니다｜찬겜동 미공개분 (라이즈·몬스타엑스·킥플립·비비지)",
+    "cover": "img/offstage/os-yt-98OU0nHTNsQ-1.jpg",
+    "images": [
+      "img/offstage/os-yt-98OU0nHTNsQ-1.jpg"
+    ],
+    "primaryUrl": "https://www.youtube.com/watch?v=98OU0nHTNsQ",
+    "primaryLabel": "前往 YouTube 原片 ↗",
+    "secondaryUrl": "",
+    "secondaryLabel": "",
+    "mirrorUrl": "https://search.bilibili.com/all?keyword=%EB%8F%99%EC%95%84%EB%A6%AC%EC%9E%A5%20%EA%B6%8C%ED%95%9C%EC%9C%BC%EB%A1%9C%20%EA%B3%B5%EA%B0%9C%ED%95%A9%EB%8B%88%EB%8B%A4%EF%BD%9C%EC%B0%AC%EA%B2%9C%EB%8F%99%20%EB%AF%B8%EA%B3%B5%EA%B0%9C%EB%B6%84%20(%EB%9D%BC%EC%9D%B4",
+    "mirrorLabel": "国内 B站搜原片 ↗"
+  },
+  {
     "id": "os-wb-5381261543605250",
     "date": "2026-12-29",
     "publishedAt": "2026-12-29T00:43:14+08:00",
