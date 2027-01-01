@@ -293,64 +293,6 @@
     "mirrorLabel": "国内 B站搜原片 ↗"
   },
   {
-    "id": "os-yt-0GZzVuCIYsY",
-    "date": "2026-12-25",
-    "publishedAt": "2026-12-25T21:00:37+08:00",
-    "kind": "video",
-    "isCha": false,
-    "platform": "YouTube",
-    "badge": "YouTube",
-    "members": [
-      "group"
-    ],
-    "author": "@weareoneEXO",
-    "collab": "",
-    "song": "",
-    "duration": "Shorts",
-    "title": "또 타야 돼…? | Waking Up The Safe🗝️ EP. 2",
-    "captionOrig": "또 타야 돼…? | Waking Up The Safe🗝️ EP. 2",
-    "captionZh": "EXO 官方油管 近 7 天更新：또 타야 돼…? | Waking Up The Safe🗝️ EP. 2",
-    "cover": "img/offstage/os-yt-0GZzVuCIYsY-1.jpg",
-    "images": [
-      "img/offstage/os-yt-0GZzVuCIYsY-1.jpg"
-    ],
-    "primaryUrl": "https://www.youtube.com/watch?v=0GZzVuCIYsY",
-    "primaryLabel": "前往 YouTube 原片 ↗",
-    "secondaryUrl": "",
-    "secondaryLabel": "",
-    "mirrorUrl": "https://search.bilibili.com/all?keyword=%EB%98%90%20%ED%83%80%EC%95%BC%20%EB%8F%BC%E2%80%A6%3F%20%7C%20Waking%20Up%20The%20Saf",
-    "mirrorLabel": "国内 B站搜原片 ↗"
-  },
-  {
-    "id": "os-yt-0-21eqfwKiQ",
-    "date": "2026-12-25",
-    "publishedAt": "2026-12-25T18:00:14+08:00",
-    "kind": "video",
-    "isCha": true,
-    "platform": "YouTube",
-    "badge": "YT Shorts",
-    "members": [
-      "lay"
-    ],
-    "author": "@LAY",
-    "collab": "",
-    "song": "",
-    "duration": "0:25",
-    "title": "Don't forget to eat well, guys！",
-    "captionOrig": "Don't forget to eat well, guys！",
-    "captionZh": "LAY 油管 近 7 天更新：Don't forget to eat well, guys！",
-    "cover": "img/offstage/os-yt-0-21eqfwKiQ-1.jpg",
-    "images": [
-      "img/offstage/os-yt-0-21eqfwKiQ-1.jpg"
-    ],
-    "primaryUrl": "https://www.youtube.com/shorts/0-21eqfwKiQ",
-    "primaryLabel": "前往 YouTube 原片 ↗",
-    "secondaryUrl": "",
-    "secondaryLabel": "",
-    "mirrorUrl": "https://search.bilibili.com/all?keyword=Don't%20forget%20to%20eat%20well%2C%20gu",
-    "mirrorLabel": "国内 B站搜原片 ↗"
-  },
-  {
     "id": "os-yt-epimG-BufS4",
     "date": "2026-12-25",
     "publishedAt": "2026-12-25T11:00:08+08:00",
