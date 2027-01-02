@@ -264,35 +264,6 @@
     "mirrorLabel": ""
   },
   {
-    "id": "os-yt-W2dEhB1gRa4",
-    "date": "2026-12-26",
-    "publishedAt": "2026-12-26T17:30:14+08:00",
-    "kind": "video",
-    "isCha": true,
-    "platform": "YouTube",
-    "badge": "YT Shorts",
-    "members": [
-      "chanyeol"
-    ],
-    "author": "@CHANYEOL",
-    "collab": "",
-    "song": "",
-    "duration": "0:25",
-    "title": "멜론 뮤직 어워드 비하인드",
-    "captionOrig": "멜론 뮤직 어워드 비하인드",
-    "captionZh": "CH CHANYEOL 油管 近 7 天更新：멜론 뮤직 어워드 비하인드",
-    "cover": "img/offstage/os-yt-W2dEhB1gRa4-1.jpg",
-    "images": [
-      "img/offstage/os-yt-W2dEhB1gRa4-1.jpg"
-    ],
-    "primaryUrl": "https://www.youtube.com/shorts/W2dEhB1gRa4",
-    "primaryLabel": "前往 YouTube 原片 ↗",
-    "secondaryUrl": "",
-    "secondaryLabel": "",
-    "mirrorUrl": "https://search.bilibili.com/all?keyword=%EB%A9%9C%EB%A1%A0%20%EB%AE%A4%EC%A7%81%20%EC%96%B4%EC%9B%8C%EB%93%9C%20%EB%B9%84%ED%95%98%EC%9D%B8%EB%93%9C",
-    "mirrorLabel": "国内 B站搜原片 ↗"
-  },
-  {
     "id": "os-yt-epimG-BufS4",
     "date": "2026-12-25",
     "publishedAt": "2026-12-25T11:00:08+08:00",
